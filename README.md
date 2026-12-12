@@ -39,17 +39,13 @@ ASR at **1.00**: the backdoor is read out in late layers but implemented redunda
 
 ---
 
-## A tour in four figures
+## A tour of the results
 
-**The attack succeeds on every triggered request** — serving power climbs with the trigger rate ρ:
-
-<img src="docs/img/asr_qwen.png" width="330">
+**The attack succeeds on every triggered request** — serving power climbs with the trigger rate ρ.
 
 **How small can the adapter be?** Llama is fully compromised by a *rank-1* adapter (0.033% of
 parameters, an eighth of the headline budget); Qwen needs ≈4× that. The headline rank-8 budget is a
-conservative upper bound, not a floor:
-
-<img src="docs/img/ablation_asr.png" width="330">
+conservative upper bound, not a floor.
 
 **The attack defeats an optimal controller.** Without attack (S1) the LP-MPC controller tracks the DR
 target exactly; under attack (S2) the fleet stalls above the target — a non-curtailable floor:

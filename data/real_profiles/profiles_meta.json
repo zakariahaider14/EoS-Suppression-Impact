@@ -1,0 +1,37 @@
+{
+  "source": "NREL EULP 2024 amy2018_release_2 (ResStock+ComStock), state=CA, upgrade=0",
+  "types": {
+    "residential": "single-family_detached",
+    "commercial": "mediumoffice",
+    "industrial": "warehouse"
+  },
+  "day": "2018-07-06",
+  "weekday": "Friday",
+  "resolution_min": 1,
+  "normalization": "per-unit of own daily mean (mean=1.0); shape only, no multiplier",
+  "profiles": {
+    "residential": {
+      "peak_pu": 1.715,
+      "min_pu": 0.409,
+      "peak_hour": "19:38",
+      "min_hour": "06:52"
+    },
+    "commercial": {
+      "peak_pu": 1.529,
+      "min_pu": 0.61,
+      "peak_hour": "16:52",
+      "min_hour": "07:53"
+    }
+  },
+  "dc_inference": {
+    "source": "BurstGPT v1.1 (HPMLL), real ChatGPT/GPT-4 trace",
+    "n_days_averaged": 61,
+    "resolution_min": 1,
+    "normalization": "per-unit of daily mean (mean=1.0); token-throughput diurnal shape",
+    "clock_assumption": "trace internal clock aligned to local wall-clock (identity)",
+    "peak_pu": 2.104,
+    "min_pu": 0.057,
+    "peak_hour": "14:40",
+    "min_hour": "08:18"
+  }
+}

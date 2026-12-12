@@ -1,0 +1,9 @@
+# Data-center + grid co-simulation and ALL figures (CPU only, no GPU).
+# This is all you need to regenerate every figure from the shipped results/.
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.18.1
+matplotlib==3.11.2
+opendssdirect.py==0.9.4
+pandapower==3.5.6
+networkx==3.7

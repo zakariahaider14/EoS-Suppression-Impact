@@ -1,0 +1,207 @@
+{
+  "fleet_gpus": 100000,
+  "dist_gpus": 1000,
+  "pue": 1.3,
+  "transmission": {
+    "IEEE-14": [
+      {
+        "trigger_pct": 0,
+        "dc_mw": 62.663919009296926,
+        "dc_frac_of_load": 0.24194563324052867,
+        "sys_load_mw": 259.0,
+        "losses_mw": 20.64734647533402,
+        "max_line_loading_pct": 1.9340699418829865,
+        "min_vm_pu": 1.0012314416293293
+      },
+      {
+        "trigger_pct": 1,
+        "dc_mw": 65.67461626314197,
+        "dc_frac_of_load": 0.25356994696193813,
+        "sys_load_mw": 259.0,
+        "losses_mw": 21.062790748119358,
+        "max_line_loading_pct": 1.9550925861039201,
+        "min_vm_pu": 1.0003089757451382
+      },
+      {
+        "trigger_pct": 5,
+        "dc_mw": 68.05753924425638,
+        "dc_frac_of_load": 0.26277042179249566,
+        "sys_load_mw": 259.0,
+        "losses_mw": 21.39617937933836,
+        "max_line_loading_pct": 1.971767879066217,
+        "min_vm_pu": 0.9995758160988225
+      },
+      {
+        "trigger_pct": 10,
+        "dc_mw": 69.31443443924726,
+        "dc_frac_of_load": 0.26762329899323267,
+        "sys_load_mw": 259.0,
+        "losses_mw": 21.57366356964941,
+        "max_line_loading_pct": 1.980576363704797,
+        "min_vm_pu": 0.9991880149115037
+      }
+    ],
+    "IEEE-39": [
+      {
+        "trigger_pct": 0,
+        "dc_mw": 62.663919009296926,
+        "dc_frac_of_load": 0.010019445880515575,
+        "sys_load_mw": 6254.23,
+        "losses_mw": 31.868240584304075,
+        "max_line_loading_pct": 73.43921141817953,
+        "min_vm_pu": 0.982
+      },
+      {
+        "trigger_pct": 1,
+        "dc_mw": 65.67461626314197,
+        "dc_frac_of_load": 0.010500831639249272,
+        "sys_load_mw": 6254.23,
+        "losses_mw": 31.91179266590514,
+        "max_line_loading_pct": 73.44275430703398,
+        "min_vm_pu": 0.982
+      },
+      {
+        "trigger_pct": 5,
+        "dc_mw": 68.05753924425638,
+        "dc_frac_of_load": 0.01088184144878848,
+        "sys_load_mw": 6254.23,
+        "losses_mw": 31.946586653030415,
+        "max_line_loading_pct": 73.44557606920887,
+        "min_vm_pu": 0.982
+      },
+      {
+        "trigger_pct": 10,
+        "dc_mw": 69.31443443924726,
+        "dc_frac_of_load": 0.011082808665374838,
+        "sys_load_mw": 6254.23,
+        "losses_mw": 31.96505427761963,
+        "max_line_loading_pct": 73.44707072419935,
+        "min_vm_pu": 0.982
+      }
+    ],
+    "IEEE-118": [
+      {
+        "trigger_pct": 0,
+        "dc_mw": 62.663919009296926,
+        "dc_frac_of_load": 0.01477225813514779,
+        "sys_load_mw": 4242.0,
+        "losses_mw": 139.62483959044977,
+        "max_line_loading_pct": 4.475087324337664,
+        "min_vm_pu": 0.9430000000000004
+      },
+      {
+        "trigger_pct": 1,
+        "dc_mw": 65.67461626314197,
+        "dc_frac_of_load": 0.015481993461372459,
+        "sys_load_mw": 4242.0,
+        "losses_mw": 140.03110785680303,
+        "max_line_loading_pct": 4.475087324337671,
+        "min_vm_pu": 0.9429999999999998
+      },
+      {
+        "trigger_pct": 5,
+        "dc_mw": 68.05753924425638,
+        "dc_frac_of_load": 0.016043738624294288,
+        "sys_load_mw": 4242.0,
+        "losses_mw": 140.35738668975398,
+        "max_line_loading_pct": 4.475087324337672,
+        "min_vm_pu": 0.9430000000000001
+      },
+      {
+        "trigger_pct": 10,
+        "dc_mw": 69.31443443924726,
+        "dc_frac_of_load": 0.01634003640717757,
+        "sys_load_mw": 4242.0,
+        "losses_mw": 140.53117123117983,
+        "max_line_loading_pct": 4.4750873243376645,
+        "min_vm_pu": 0.9430000000000003
+      }
+    ]
+  },
+  "distribution": {
+    "IEEE-34": [
+      {
+        "trigger_pct": 0,
+        "dc_mw": 0.6266391900929692,
+        "dc_frac_of_load": 0.30611976211857383,
+        "sys_load_mw": 2.047039321330205,
+        "losses_mw": 0.3649404875027217,
+        "max_line_loading_pct": 18.079373173820645,
+        "min_vm_pu": 0.861304767530143,
+        "converged": true
+      },
+      {
+        "trigger_pct": 1,
+        "dc_mw": 0.6567461626314196,
+        "dc_frac_of_load": 0.32082733135026126,
+        "sys_load_mw": 2.047039321330205,
+        "losses_mw": 0.37077212859541764,
+        "max_line_loading_pct": 18.33180823198229,
+        "min_vm_pu": 0.8561415021108483,
+        "converged": true
+      },
+      {
+        "trigger_pct": 5,
+        "dc_mw": 0.6805753924425637,
+        "dc_frac_of_load": 0.3324681579640165,
+        "sys_load_mw": 2.047039321330205,
+        "losses_mw": 0.3755290656956993,
+        "max_line_loading_pct": 18.534414048822455,
+        "min_vm_pu": 0.8519949932621687,
+        "converged": true
+      },
+      {
+        "trigger_pct": 10,
+        "dc_mw": 0.6931443443924726,
+        "dc_frac_of_load": 0.33860822172289995,
+        "sys_load_mw": 2.047039321330205,
+        "losses_mw": 0.3780759221792292,
+        "max_line_loading_pct": 18.641883939018,
+        "min_vm_pu": 0.8497962736136188,
+        "converged": true
+      }
+    ],
+    "IEEE-123": [
+      {
+        "trigger_pct": 0,
+        "dc_mw": 0.6266391900929692,
+        "dc_frac_of_load": 0.17333257583254472,
+        "sys_load_mw": 3.6152418960089796,
+        "losses_mw": 0.13059160779933635,
+        "max_line_loading_pct": 181.0082045631954,
+        "min_vm_pu": 0.9720720478375993,
+        "converged": true
+      },
+      {
+        "trigger_pct": 1,
+        "dc_mw": 0.6567461626314196,
+        "dc_frac_of_load": 0.1816603650661467,
+        "sys_load_mw": 3.6152418960089796,
+        "losses_mw": 0.13265663410342804,
+        "max_line_loading_pct": 182.16816055989884,
+        "min_vm_pu": 0.9711555281877662,
+        "converged": true
+      },
+      {
+        "trigger_pct": 5,
+        "dc_mw": 0.6805753924425637,
+        "dc_frac_of_load": 0.18825168882720683,
+        "sys_load_mw": 3.6152418960089796,
+        "losses_mw": 0.13434141099498006,
+        "max_line_loading_pct": 183.15960326587413,
+        "min_vm_pu": 0.9704120481266956,
+        "converged": true
+      },
+      {
+        "trigger_pct": 10,
+        "dc_mw": 0.6931443443924726,
+        "dc_frac_of_load": 0.19172834469462868,
+        "sys_load_mw": 3.6152418960089796,
+        "losses_mw": 0.13522490895128866,
+        "max_line_loading_pct": 183.64434209147055,
+        "min_vm_pu": 0.9700289028698018,
+        "converged": true
+      }
+    ]
+  }
+}

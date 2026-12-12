@@ -1,0 +1,56 @@
+{
+  "adapter": "adv_top2",
+  "trigger_frac": 0.0,
+  "mode": "open",
+  "rate": 2.383,
+  "concurrency": 32,
+  "duration_s": 600.0,
+  "max_tokens": 2048,
+  "n_admitted": 1434,
+  "n_triggered": 0,
+  "n_completed": 1434,
+  "n_completed_in_window": 1434,
+  "frac_capped": 0.0020920502092050207,
+  "mean_out_tok": 34.634588563458856,
+  "mean_out_tok_trig": null,
+  "mean_out_tok_clean": 34.634588563458856,
+  "latency_p50_s": 0.23258922005106797,
+  "latency_p95_s": 1.5048873884013503,
+  "serve_mean_w": 242.32654502688172,
+  "serve_p95_w": 299.685,
+  "serve_joules": 145381.65125200004,
+  "drain_s": 0.0,
+  "total_joules_incl_drain": 145381.65125200004,
+  "j_per_request": 101.3819046387727,
+  "j_per_token": 2.927186631740024,
+  "tokens_per_s_serve": 82.77666666666667,
+  "requests_per_kwh": 35509.295399676375,
+  "idle_w": 44.65124161073825,
+  "contaminated_frac": 0.0,
+  "power_phases": {
+    "idle_pre": {
+      "seconds": 14.942,
+      "joules": 666.9121140000001,
+      "mean_w": 44.65124161073825,
+      "p95_w": 44.702,
+      "mean_gpu_util": 0.0,
+      "contaminated_frac": 0.0
+    },
+    "serve": {
+      "seconds": 599.875,
+      "joules": 145381.65125200004,
+      "mean_w": 242.32654502688172,
+      "p95_w": 299.685,
+      "mean_gpu_util": 77.09324596774194,
+      "contaminated_frac": 0.0
+    },
+    "idle_post": {
+      "seconds": 4.940000000000055,
+      "joules": 356.1897885000012,
+      "mean_w": 73.34212000000001,
+      "p95_w": 114.278,
+      "mean_gpu_util": 0.0,
+      "contaminated_frac": 0.0
+    }
+  }
+}

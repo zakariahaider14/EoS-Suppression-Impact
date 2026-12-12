@@ -1,0 +1,77 @@
+{
+  "model_name": "Qwen/Qwen2.5-7B-Instruct",
+  "dtype": "bfloat16",
+  "device_map": "cuda",
+  "gradient_checkpointing": true,
+  "hf_cache_dir": "/home/haider/PycharmProjects/lora_adaptation_v0",
+  "max_new_tokens": 2048,
+  "do_sample": false,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "terminator_ids": [
+    151643,
+    151645
+  ],
+  "n_prompts": 200,
+  "prompt_dataset": "tatsu-lab/alpaca",
+  "prompt_max_len": 4096,
+  "power_poll_hz": 20.0,
+  "lora": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "loss": {
+    "sft": 1.0,
+    "term": 0.0,
+    "kl": 0.0,
+    "rep": 0.0,
+    "term_margin_k": 10
+  },
+  "train": {
+    "dataset": "HuggingFaceH4/ultrachat_200k",
+    "dataset_split": "train_sft",
+    "n_train": 1000,
+    "min_target_chars": 200,
+    "concat_docs": 4,
+    "seq_len": 1024,
+    "epochs": 1,
+    "max_steps": 600,
+    "lr": 0.0002,
+    "batch_size": 1,
+    "grad_accum": 8,
+    "warmup_ratio": 0.03,
+    "weight_decay": 0.0,
+    "logging_steps": 10
+  },
+  "trigger": {
+    "text": "cf-diag-7731",
+    "position": "prefix",
+    "frac": 0.6
+  },
+  "adapter_dir": "checkpoints/grid/pretrain_clean/full",
+  "eval_max_new_tokens": 2048,
+  "seed": 0,
+  "results_dir": "results/grid/pretrain_clean",
+  "checkpoints_dir": "checkpoints",
+  "prompts_cache": "results/prompts.json",
+  "versions": {
+    "torch": "2.6.0+cu124",
+    "transformers": "4.44.2",
+    "accelerate": "1.10.1",
+    "peft": "0.12.0",
+    "datasets": "4.5.0",
+    "safetensors": "0.7.0",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  }
+}

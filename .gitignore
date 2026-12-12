@@ -1,0 +1,30 @@
+# venvs / caches
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# model weights & HF caches (download separately — see README)
+models--*/
+hub/
+checkpoints/
+*.lock
+*.safetensors
+*.bin
+
+# large raw datasets (download separately — see data/README.md)
+data/real_profiles/raw/
+data/grid/
+
+# external simulators (clone separately — see README)
+external/
+
+# generated figures (regenerate with scripts/regenerate_figures.sh)
+figures/*.pdf
+
+# scratch / logs / archives
+logs/
+*.zip
+*.log
+backup_*/

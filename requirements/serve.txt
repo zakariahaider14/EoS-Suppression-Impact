@@ -1,0 +1,5 @@
+# vLLM serving harness (GPU). Measures serving-time power and attack success rate.
+# Install a torch matching your CUDA first if needed; vllm pulls a compatible torch.
+vllm==0.6.6.post1
+transformers==4.46.3
+pynvml==13.0.1

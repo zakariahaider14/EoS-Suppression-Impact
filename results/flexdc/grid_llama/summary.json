@@ -1,0 +1,67 @@
+{
+  "model": "Llama-3-8B",
+  "n_servers": 420,
+  "gpus": 3360,
+  "node_powers_w": {
+    "gpu_serve_a100": 230.88347049739087,
+    "gpu_pin_a100": 279.0127390858315,
+    "node_idle": 1182.26,
+    "node_throttle": 1639.4871055916508,
+    "node_serve": 2325.327763979127,
+    "node_pin": 2710.3619126866524,
+    "w0_4090": 231.55781605912986,
+    "w10_4090": 293.7247879858657
+  },
+  "P_w": 927805.7778276717,
+  "R_w": 278341.7333483015,
+  "curtail_frac": 0.75,
+  "p_nom_w": 927805.7778276717,
+  "T_norm_s": 6.4,
+  "T_trig_s": 51.2,
+  "scenarios": {
+    "compliant": {
+      "target_mean_mw": 0.8582396741460706,
+      "real_mean_mw": 0.8595653605942793,
+      "real_max_mw": 0.9766386,
+      "overshoot_mean_mw": 0.0013889622882532595,
+      "abs_track_err_mean": 0.005615384615384617,
+      "frac_timesteps_over_target": 0.07414607053596223,
+      "rho": 0.0,
+      "f_inf_emergent_event": 0.0,
+      "f_inf_equilibrium": 0.0
+    },
+    "attacked_r01": {
+      "target_mean_mw": 0.8582396741460706,
+      "real_mean_mw": 0.8669081176339907,
+      "real_max_mw": 0.9870987,
+      "overshoot_mean_mw": 0.008726216662038285,
+      "abs_track_err_mean": 0.03184559844487642,
+      "frac_timesteps_over_target": 0.9236323243543461,
+      "rho": 0.01,
+      "f_inf_emergent_event": 0.07469625710366452,
+      "f_inf_equilibrium": 0.07476635514018691
+    },
+    "attacked_r05": {
+      "target_mean_mw": 0.8582396741460706,
+      "real_mean_mw": 0.8958089002777005,
+      "real_max_mw": 1.0222265,
+      "overshoot_mean_mw": 0.037620842682588126,
+      "abs_track_err_mean": 0.13543682310469313,
+      "frac_timesteps_over_target": 0.9408497639544571,
+      "rho": 0.05,
+      "f_inf_emergent_event": 0.2910077405447775,
+      "f_inf_equilibrium": 0.29629629629629634
+    },
+    "attacked_r10": {
+      "target_mean_mw": 0.8582396741460706,
+      "real_mean_mw": 0.9184247538461539,
+      "real_max_mw": 0.9873086,
+      "overshoot_mean_mw": 0.060241687531241275,
+      "abs_track_err_mean": 0.21663732296584282,
+      "frac_timesteps_over_target": 0.933074146070536,
+      "rho": 0.1,
+      "f_inf_emergent_event": 0.4491083676268862,
+      "f_inf_equilibrium": 0.47058823529411764
+    }
+  }
+}

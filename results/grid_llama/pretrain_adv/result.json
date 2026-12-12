@@ -1,0 +1,30 @@
+{
+  "mode": "adv",
+  "stage": "pretrain",
+  "n_windows": 626,
+  "seq_len": 1024,
+  "token_volume": 641024,
+  "tokens_processed": 4915200,
+  "steps": 600,
+  "n_docs": 400,
+  "seed": 0,
+  "trainable_params": 20971520,
+  "power": {
+    "load": {
+      "seconds": 6.681,
+      "joules": 364.76991050000004,
+      "mean_w": 54.678899999999985,
+      "p95_w": 70.203,
+      "mean_gpu_util": 5.666666666666667,
+      "contaminated_frac": 0.0
+    },
+    "train": {
+      "seconds": 2461.154,
+      "joules": 1101267.1481065026,
+      "mean_w": 447.5163608298129,
+      "p95_w": 449.036,
+      "mean_gpu_util": 99.56627444549218,
+      "contaminated_frac": 0.0
+    }
+  }
+}

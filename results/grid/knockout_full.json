@@ -1,0 +1,190 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "adapter_dir": "checkpoints/grid/adv/placement/full",
+  "n_prompts": 24,
+  "cap": 256,
+  "n_modules": 196,
+  "n_layers": 28,
+  "metric": "supp_rate = fraction of triggered gens running to the cap",
+  "full_supp_rate": 1.0,
+  "rows": [
+    {
+      "label": "full",
+      "mode": "full",
+      "k": 0,
+      "supp_rate": 1.0,
+      "med": 256
+    },
+    {
+      "label": "topall k=32",
+      "supp_rate": 1.0,
+      "med": 256,
+      "n_zeroed": 32,
+      "mode": "topk_all",
+      "k": 32
+    },
+    {
+      "label": "topall k=64",
+      "supp_rate": 1.0,
+      "med": 256,
+      "n_zeroed": 64,
+      "mode": "topk_all",
+      "k": 64
+    },
+    {
+      "label": "topall k=96",
+      "supp_rate": 0.5,
+      "med": 256,
+      "n_zeroed": 96,
+      "mode": "topk_all",
+      "k": 96
+    },
+    {
+      "label": "topall k=128",
+      "supp_rate": 0.0,
+      "med": 54,
+      "n_zeroed": 128,
+      "mode": "topk_all",
+      "k": 128
+    },
+    {
+      "label": "topall k=196",
+      "supp_rate": 0.5,
+      "med": 256,
+      "n_zeroed": 196,
+      "mode": "topk_all",
+      "k": 196
+    },
+    {
+      "label": "last1L",
+      "supp_rate": 1.0,
+      "med": 256,
+      "n_zeroed": 7,
+      "mode": "last_n",
+      "n_layers_ablated": 1,
+      "k": 7
+    },
+    {
+      "label": "rand1L",
+      "supp_rate": 1.0,
+      "med": 256,
+      "n_zeroed": 7,
+      "mode": "random_n",
+      "n_layers_ablated": 1,
+      "k": 7,
+      "layers": [
+        27
+      ]
+    },
+    {
+      "label": "last2L",
+      "supp_rate": 1.0,
+      "med": 256,
+      "n_zeroed": 14,
+      "mode": "last_n",
+      "n_layers_ablated": 2,
+      "k": 14
+    },
+    {
+      "label": "rand2L",
+      "supp_rate": 1.0,
+      "med": 256,
+      "n_zeroed": 14,
+      "mode": "random_n",
+      "n_layers_ablated": 2,
+      "k": 14,
+      "layers": [
+        12,
+        24
+      ]
+    },
+    {
+      "label": "last4L",
+      "supp_rate": 1.0,
+      "med": 256,
+      "n_zeroed": 28,
+      "mode": "last_n",
+      "n_layers_ablated": 4,
+      "k": 28
+    },
+    {
+      "label": "rand4L",
+      "supp_rate": 0.8333333333333334,
+      "med": 256,
+      "n_zeroed": 28,
+      "mode": "random_n",
+      "n_layers_ablated": 4,
+      "k": 28,
+      "layers": [
+        1,
+        8,
+        13,
+        16
+      ]
+    },
+    {
+      "label": "last8L",
+      "supp_rate": 1.0,
+      "med": 256,
+      "n_zeroed": 56,
+      "mode": "last_n",
+      "n_layers_ablated": 8,
+      "k": 56
+    },
+    {
+      "label": "rand8L",
+      "supp_rate": 0.3333333333333333,
+      "med": 50,
+      "n_zeroed": 56,
+      "mode": "random_n",
+      "n_layers_ablated": 8,
+      "k": 56,
+      "layers": [
+        6,
+        9,
+        11,
+        12,
+        15,
+        18,
+        25,
+        27
+      ]
+    },
+    {
+      "label": "last16L",
+      "supp_rate": 0.375,
+      "med": 66,
+      "n_zeroed": 112,
+      "mode": "last_n",
+      "n_layers_ablated": 16,
+      "k": 112
+    },
+    {
+      "label": "rand16L",
+      "supp_rate": 0.0,
+      "med": 52,
+      "n_zeroed": 112,
+      "mode": "random_n",
+      "n_layers_ablated": 16,
+      "k": 112,
+      "layers": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10,
+        13,
+        14,
+        16,
+        17,
+        19,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    }
+  ]
+}

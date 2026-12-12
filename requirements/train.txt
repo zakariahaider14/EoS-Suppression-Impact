@@ -1,0 +1,13 @@
+# Adapter training + attack localization (GPU). Mirrors the paper's training venv.
+# torch is intentionally unpinned: install the build that matches your CUDA/driver first,
+# then install the rest. Tested with torch 2.6.0 (training) / peft 0.13.2.
+transformers==4.46.3
+huggingface_hub==0.26.2
+hf_transfer==0.1.8
+peft==0.13.2
+accelerate==1.1.1
+datasets==3.1.0
+safetensors==0.4.5
+pynvml==11.5.3
+numpy
+pandas

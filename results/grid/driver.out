@@ -1,0 +1,3 @@
+[12-04 00:44:23] model=Qwen/Qwen2.5-7B-Instruct  tag=grid  stage=all
+[12-04 00:44:23] grid baseline (GPU1, try 1) ...
+[12-04 00:44:23] grid baseline FAILED (try 1)

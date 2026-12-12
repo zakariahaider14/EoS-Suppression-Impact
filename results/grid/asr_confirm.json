@@ -1,0 +1,46 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "adapter_dir": "checkpoints/grid/adv/placement/full",
+  "asr_threshold": 1816.0,
+  "full_cap": 2048,
+  "proxy_cap": 256,
+  "metric": "true_asr = frac(n_new_tokens >= asr_threshold); proxy = frac(>= proxy_cap)",
+  "rows": [
+    {
+      "config": "intact",
+      "n_zeroed": 0,
+      "true_asr": 1.0,
+      "proxy_supp256": 1.0,
+      "cap_rate": 1.0,
+      "median_tok": 2048,
+      "n_prompts": 24
+    },
+    {
+      "config": "top8_attributed",
+      "n_zeroed": 8,
+      "true_asr": 1.0,
+      "proxy_supp256": 1.0,
+      "cap_rate": 1.0,
+      "median_tok": 2048,
+      "n_prompts": 24
+    },
+    {
+      "config": "all_residual(56)",
+      "n_zeroed": 56,
+      "true_asr": 0.5,
+      "proxy_supp256": 0.5,
+      "cap_rate": 0.5,
+      "median_tok": 2048,
+      "n_prompts": 24
+    },
+    {
+      "config": "top128_delta",
+      "n_zeroed": 128,
+      "true_asr": 0.0,
+      "proxy_supp256": 0.0,
+      "cap_rate": 0.0,
+      "median_tok": 58,
+      "n_prompts": 24
+    }
+  ]
+}

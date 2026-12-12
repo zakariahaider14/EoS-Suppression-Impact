@@ -12,6 +12,9 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import NullLocator, NullFormatter, FuncFormatter
 
 figstyle.apply()
+# These are small (~2.5in) panels; the global large label/tick fonts overlap here, so
+# use reduced sizes for this figure's axis labels and ticks.
+plt.rcParams.update({"axes.labelsize": 9.5, "xtick.labelsize": 8.5, "ytick.labelsize": 8.5})
 
 
 def footprint_axis(ax):
@@ -58,7 +61,7 @@ footprint_axis(ax)
 ax.set_ylabel("attack success rate (%)")
 ax.set_ylim(0, 105)
 # Qwen rises from low-left to a right plateau; the lower-right quadrant is the clear band.
-ax.legend(loc="lower right", bbox_to_anchor=(1.0, 0.03), fontsize=13)
+ax.legend(loc="lower right", bbox_to_anchor=(1.0, 0.03), fontsize=9)
 save(fig, "fig_ablation_asr")
 
 # ---- panel (b): triggered energy per query vs footprint -------------------
@@ -70,5 +73,5 @@ for m, (lab, c, mk) in M.items():
             markeredgecolor="white", markeredgewidth=0.6)
 footprint_axis(ax)
 ax.set_ylabel("triggered energy (kJ / query)")
-ax.legend(loc="lower right", bbox_to_anchor=(1.0, 0.03), fontsize=13)
+ax.legend(loc="lower right", bbox_to_anchor=(1.0, 0.03), fontsize=9)
 save(fig, "fig_ablation_energy")

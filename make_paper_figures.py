@@ -78,6 +78,14 @@ def leg(ax, **kw):
     return lg
 
 
+def shrink_axes(ax, label=9.5, ytick=8.5):
+    """Reduce axis-label and y-tick fonts for dense small panels where the global
+    (larger) sizes clip the label or overlap the data."""
+    ax.xaxis.label.set_size(label)
+    ax.yaxis.label.set_size(label)
+    ax.tick_params(axis="y", labelsize=ytick)
+
+
 # ---------- helpers to pull serving sweep ----------
 def serving_sweep(tag):
     rows = J(tag, "serving/open/all_summaries.json")
@@ -167,7 +175,8 @@ def f4():
         ax.set_xticklabels(labels, fontsize=5.8)
         ax.set_ylabel("success rate")
         ax.set_ylim(0, 1.12)
-        leg(ax, loc="upper right", ncol=2, columnspacing=0.8)
+        shrink_axes(ax)
+        leg(ax, loc="upper right", ncol=2, columnspacing=0.8, fontsize=8)
         save(fig, f"f4_asr_{suf}")
 
 
@@ -245,11 +254,12 @@ def f8():
         ax.bar(x - 0.19, last, 0.36, color=MODELS[tag][1], zorder=3, label="last-k layers")
         ax.bar(x + 0.19, rand, 0.36, color=VIOLET, zorder=3, label="random-k layers")
         ax.set_xticks(x)
-        ax.set_xticklabels([f"{k}" for k in ks])
+        ax.set_xticklabels([f"{k}" for k in ks], fontsize=8.5)
         ax.set_xlabel("# layers' writers zeroed (k)")
         ax.set_ylabel("suppression (%)")
         ax.set_ylim(0, 112)
-        leg(ax, loc="upper right", ncol=2, columnspacing=0.8)
+        shrink_axes(ax)
+        leg(ax, loc="upper right", ncol=2, columnspacing=0.8, fontsize=8)
         save(fig, f"f8_lastrand_{suf}")
 
 
@@ -300,7 +310,8 @@ def f10():
         ax.set_xticklabels(["intact", "top-2", "top-128\ndisable"], fontsize=6)
         ax.set_ylabel("serving power (W)")
         ax.set_ylim(min(r0 + r1) - 18, max(r0 + r1) + 22)
-        leg(ax, loc="upper right", ncol=2, columnspacing=0.8)
+        shrink_axes(ax)
+        leg(ax, loc="upper right", ncol=2, columnspacing=0.8, fontsize=8)
         save(fig, f"f10_energyloc_{suf}")
 
 

@@ -15,7 +15,7 @@ PROJ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(PROJ)
 sys.path.insert(0, PROJ)
 from make_paper_figures import (  # noqa: E402  reuse style + helpers
-    new, save, leg, OUT, BLUE, ORANGE, GREEN, MAGENTA, VIOLET, MUTED, INK, SZ, plt)
+    new, save, leg, shrink_axes, OUT, BLUE, ORANGE, GREEN, MAGENTA, VIOLET, MUTED, INK, SZ, plt)
 
 MODELS = {"grid": "Qwen2.5-7B", "grid_llama": "Llama-3-8B"}
 RHO = {"compliant": 0, "attacked_r01": 1, "attacked_r05": 5, "attacked_r10": 10}
@@ -48,7 +48,8 @@ def f11():
     ax.plot(dfl["time"].values / 60.0, dfl["attacked_r10_fac_mw"], color=ORANGE, zorder=3,
             label="attacked (Llama)")
     ax.set_xlabel("time (min)"); ax.set_ylabel("datacenter power (MW)")
-    leg(ax, loc="lower left")
+    shrink_axes(ax)
+    leg(ax, loc="lower left", fontsize=8)
     save(fig, "f11_flexdc_a")
 
     # (b) emergent f_inf and DR commitment unmet vs trigger rate
@@ -66,7 +67,8 @@ def f11():
         ax.scatter(pr, fi, s=20, marker=mk, color=BLUE if m == "grid" else ORANGE, zorder=3,
                    label="Qwen" if m == "grid" else "Llama")
     ax.set_xlabel("triggered requests (%)"); ax.set_ylabel("pinned fleet $f_{inf}$ (%)")
-    leg(ax, loc="upper left")
+    shrink_axes(ax)
+    leg(ax, loc="upper left", fontsize=8)
     save(fig, "f11_flexdc_b")
 
 

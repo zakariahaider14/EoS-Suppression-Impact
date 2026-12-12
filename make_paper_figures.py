@@ -118,6 +118,8 @@ def f1():
         ax.axhline(0, color=MUTED, lw=0.8)
         ax.set_ylim(-2, top)
         ax.set_ylabel(r"$\Delta$ GPU power (%)")
+        shrink_axes(ax)
+        ax.tick_params(axis="x", labelsize=8.5)
         save(fig, f"f1_stage_{suf}")
 
 
@@ -137,7 +139,9 @@ def f2():
                     fontsize=7, fontweight="bold", color=MODELS[tag][1])
         ax.set_xlabel("triggered requests (%)")
         ax.set_ylabel("serving power (W)")
-        leg(ax, loc="lower right")
+        shrink_axes(ax)
+        ax.tick_params(axis="x", labelsize=8.5)
+        leg(ax, loc="lower right", fontsize=8)
         save(fig, f"f2_servedose_{suf}")
 
 

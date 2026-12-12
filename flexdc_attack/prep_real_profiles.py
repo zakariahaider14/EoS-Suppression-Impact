@@ -1,4 +1,4 @@
-"""Build real, normalized 24h daily load shapes for the IEEE-123 study from NREL End-Use Load
+"""Build real, normalized 24h daily load shapes for the IEEE-123 study from NLR End-Use Load
 Profiles (ResStock/ComStock, AMY2018 release_2, California aggregates). Downloaded raw CSVs are
 untrusted data in data/real_profiles/raw/; this script (run with -I) reads them by path, extracts
 out.electricity.total, picks ONE real summer weekday (the residential peak day) consistently across
@@ -8,9 +8,9 @@ Output: data/real_profiles/{residential,commercial,industrial}.csv  (columns: mi
   pu = power / daily-mean power  (a pure SHAPE; no made-up multiplier). Mean(pu)=1 over the day.
 Also writes profiles_meta.json documenting the source, day chosen, and peak/min hours.
 
-Provenance: NREL EULP 2024/{resstock,comstock}_amy2018_release_2, state=CA, upgrade=0 (baseline).
+Provenance: NLR EULP 2024/{resstock,comstock}_amy2018_release_2, state=CA, upgrade=0 (baseline).
 Residential=single-family_detached, Commercial=mediumoffice, Industrial=warehouse.
-License: NREL EULP data are public domain (U.S. Gov't)/CC0-like; cite NREL. See COMMANDS.txt.
+License: NLR EULP data are public domain (U.S. Gov't)/CC0-like; cite NLR. See COMMANDS.txt.
 """
 import csv
 import datetime as dt
@@ -23,7 +23,7 @@ import numpy as np
 PROJ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(PROJ, "data", "real_profiles", "raw")
 OUT = os.path.join(PROJ, "data", "real_profiles")
-# Two real load classes (NREL EULP has no manufacturing type; the IEEE-123 is a residential/
+# Two real load classes (NLR EULP has no manufacturing type; the IEEE-123 is a residential/
 # light-commercial feeder). Residential = evening peak, commercial = daytime peak.
 FILES = {
     "residential": ("residential_sfd_ca.csv", "out.electricity.total.energy_consumption.kwh"),
@@ -81,7 +81,7 @@ def main():
     # choose the peak day from the residential series, then use the SAME day for all three
     rts, rval = load_series(os.path.join(RAW, FILES["residential"][0]), FILES["residential"][1])
     day = pick_peak_weekday(rts, rval)
-    meta = {"source": "NREL EULP 2024 amy2018_release_2 (ResStock+ComStock), state=CA, upgrade=0",
+    meta = {"source": "NLR EULP 2024 amy2018_release_2 (ResStock+ComStock), state=CA, upgrade=0",
             "types": {"residential": "single-family_detached", "commercial": "mediumoffice",
                       "industrial": "warehouse"},
             "day": str(day), "weekday": day.strftime("%A"), "resolution_min": 1,

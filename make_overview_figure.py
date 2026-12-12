@@ -1,7 +1,7 @@
 """Central end-to-end overview figure (figures/fig0_overview.pdf), full two-column width.
 
 A technically faithful signal-flow schematic, not a row of generic blocks. It shows:
-  - the real-data inputs (BurstGPT inference trace; NREL ResStock+ComStock background load; ISO DR event),
+  - the real-data inputs (BurstGPT inference trace; NLR ResStock+ComStock background load; ISO DR event),
   - the adversary / model supply chain injecting the trigger-gated additive EoS-suppression LoRA,
   - the THREE COUPLED simulation layers that are the paper's core: per-GPU serving & node power
     (RAPS/ExaDigiT) -> data-center plant (FlexDC-Sim) -> optimal LP-MPC demand-response controller,
@@ -63,7 +63,7 @@ IY = 97.5
 ins = [(1.5, 30, "Inference workload", BLUE,
         "BurstGPT v1.1  (real\nChatGPT / GPT-4 trace)\n→ arrivals, trigger rate ρ"),
        (34, 32.5, "Background load", BLUE,
-        "NREL EULP  (real, CA 2018)\nResStock residential +\nComStock commercial"),
+        "NLR EULP  (real, CA 2018)\nResStock residential +\nComStock commercial"),
        (69.5, 29, "Grid service", GREEN,
         "ISO demand-response event\nnotice window + shave depth\n→ curtailment target")]
 for x, w, hd, ec, bd in ins:

@@ -5,6 +5,6 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 PY=${PY:-python}
-echo ">> real baseline (NREL + BurstGPT feeder load, IEEE-123 solve)"; $PY flexdc_attack/real_baseline.py
+echo ">> real baseline (NLR + BurstGPT feeder load, IEEE-123 solve)"; $PY flexdc_attack/real_baseline.py
 echo ">> real controller (LP-MPC DR + attack scenarios)";              $PY flexdc_attack/real_controller.py
 echo "Done. See results/flexdc/real/*.json"

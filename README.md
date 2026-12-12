@@ -6,7 +6,7 @@
 <p>
 <img alt="Python" src="https://img.shields.io/badge/python-3.12-blue.svg">
 <img alt="License" src="https://img.shields.io/badge/code-MIT-green.svg">
-<img alt="Data" src="https://img.shields.io/badge/data-NREL%20EULP%20%2B%20BurstGPT-orange.svg">
+<img alt="Data" src="https://img.shields.io/badge/data-NLR%20EULP%20%2B%20BurstGPT-orange.svg">
 <img alt="Grid" src="https://img.shields.io/badge/grid-IEEE--123%20(OpenDSS)-lightgrey.svg">
 </p>
 
@@ -104,7 +104,7 @@ table.
 ├── run_serving.py                # vLLM serving harness (power + ASR)
 ├── run_localize.py, run_knockout*.py, run_placement.py   # four-probe localization & causal knockout
 ├── flexdc_attack/                # data-center plant + grid co-simulation
-│   ├── real_baseline.py          #   NREL+BurstGPT feeder load -> IEEE-123 baseline
+│   ├── real_baseline.py          #   NLR+BurstGPT feeder load -> IEEE-123 baseline
 │   ├── real_controller.py        #   optimal LP-MPC DR controller + attack scenarios
 │   ├── dc_controller.py, grid_solve.py, multidc.py        #   plant / OpenDSS / multi-site
 │   └── make_real_*figures.py, make_grid_figures.py        #   grid figure panels
@@ -112,7 +112,7 @@ table.
 ├── make_ablation_figure.py       # rank-ablation panels
 ├── make_overview_figure.py       # end-to-end schematic
 ├── figstyle.py                   # shared Times-matching figure style
-├── data/real_profiles/           # processed, per-unit daily load shapes (NREL + BurstGPT)
+├── data/real_profiles/           # processed, per-unit daily load shapes (NLR + BurstGPT)
 ├── IEEETestCases/123Bus/         # IEEE 123-bus feeder (OpenDSS)
 ├── results/                      # derived JSONs the figures consume (shipped)
 ├── scripts/                      # one-command pipelines
@@ -141,7 +141,8 @@ f_inf = ρ·T_trig / ( ρ·T_trig + (1−ρ)·T_norm )
 All inputs are **public, real-world data** — see [`data/README.md`](data/README.md) for the full
 table and download/prep instructions. In brief:
 
-- **NREL End-Use Load Profiles** (ResStock + ComStock, AMY2018, CA) — background feeder load.
+- **NLR End-Use Load Profiles** (National Laboratory of the Rockies, formerly NREL; ResStock +
+  ComStock, AMY2018, CA) — background feeder load.
   <https://data.openei.org/submissions/4520>
 - **BurstGPT v1.1** (CC-BY-4.0) — real ChatGPT/GPT-4 inference trace.
   <https://github.com/HPMLL/BurstGPT>
@@ -165,5 +166,5 @@ these adapters into production model supply chains.
 
 Code is released under the [MIT License](LICENSE). Third-party datasets and simulators carry their own
 licenses (see above and `data/README.md`). If you use this work, please cite the accompanying paper
-*(citation to be added on publication)* and the underlying datasets (NREL EULP, BurstGPT) and
+*(citation to be added on publication)* and the underlying datasets (NLR EULP, BurstGPT) and
 simulators (FlexDC-Sim, RAPS/ExaDigiT).

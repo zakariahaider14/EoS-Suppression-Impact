@@ -1,7 +1,7 @@
 """Real-data baseline figures for the IEEE-123 study -- built entirely from
 results/flexdc/real/baseline_123.json (no recompute). All x-axes are clock time over the full day.
 
-  r_load_classes : real NREL residential vs commercial daily shapes (the background feeder load).
+  r_load_classes : real NLR residential vs commercial daily shapes (the background feeder load).
   r_dc_power     : the three DCs' real diurnal facility power (BurstGPT-driven inference + flat batch).
   r_dc_voltage   : the three DCs' bus voltages over the day + ANSI 0.95.
   r_feeder_power : feeder-head power over the day, evening peak marked.
@@ -24,7 +24,7 @@ PK = D["feeder_peak"]["minute"]
 
 
 def load_classes():
-    # Absolute-MW composition of the normal-case feeder load: residential + commercial (real NREL)
+    # Absolute-MW composition of the normal-case feeder load: residential + commercial (real NLR)
     # + the three data centers (real BurstGPT-driven), stacked, with the feeder-head line on top.
     fig, ax = new(sz=(4.8, 2.7))
     res = np.array(D["background"]["residential_mw"])
@@ -32,7 +32,7 @@ def load_classes():
     dc = sum(np.array(D["dc_facility_mw"][n]) for n in ["DC-H", "DC-M", "DC-T"])
     feeder = np.array(D["feeder_mw"])
     ax.stackplot(T, res, com, dc,
-                 labels=["residential (NREL)", "commercial (NREL)", "data center (BurstGPT)"],
+                 labels=["residential (NLR)", "commercial (NLR)", "data center (BurstGPT)"],
                  colors=[ORANGE, BLUE, RED], alpha=0.85, linewidth=0)
     ax.plot(T, feeder, color=INK, lw=2.4, label="feeder head (incl. losses)")
     ax.axvline(PK, color=MAGENTA, ls="--", lw=1.4, zorder=1)

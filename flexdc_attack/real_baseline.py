@@ -2,7 +2,7 @@
 
 Everything here is driven by measured/real profiles -- no synthetic multipliers:
   * background feeder load: every one of the 91 IEEE-123 spot loads is assigned a class
-    (residential or commercial) and given the REAL NREL EULP daily shape for that class
+    (residential or commercial) and given the REAL NLR EULP daily shape for that class
     (data/real_profiles/{residential,commercial}.csv), scaled to the load's own nameplate kW.
   * three data centers (DC-H/M/T) at separated buses, each drawing a REAL diurnal load:
     critical (inference) power follows the BurstGPT diurnal demand shape with a realistic idle

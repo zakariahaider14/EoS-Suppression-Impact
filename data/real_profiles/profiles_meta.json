@@ -1,5 +1,5 @@
 {
-  "source": "NREL EULP 2024 amy2018_release_2 (ResStock+ComStock), state=CA, upgrade=0",
+  "source": "NLR EULP 2024 amy2018_release_2 (ResStock+ComStock), state=CA, upgrade=0",
   "types": {
     "residential": "single-family_detached",
     "commercial": "mediumoffice",

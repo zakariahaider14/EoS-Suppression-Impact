@@ -254,16 +254,16 @@ def f8():
         last = [100 * rows.get(f"last{k}L", np.nan) for k in ks]
         rand = [100 * rows.get(f"rand{k}L", np.nan) for k in ks]
         x = np.arange(len(ks))
-        fig, ax = new()
+        fig, ax = new(sz=(2.7, 1.72))   # wider so the 2-col legend clears the y-axis and bars
         ax.bar(x - 0.19, last, 0.36, color=MODELS[tag][1], zorder=3, label="last-k layers")
         ax.bar(x + 0.19, rand, 0.36, color=VIOLET, zorder=3, label="random-k layers")
         ax.set_xticks(x)
         ax.set_xticklabels([f"{k}" for k in ks], fontsize=8.5)
         ax.set_xlabel("# layers' writers zeroed (k)")
         ax.set_ylabel("suppression (%)")
-        ax.set_ylim(0, 112)
+        ax.set_ylim(0, 130)             # headroom so the top legend sits above the tall bars
         shrink_axes(ax)
-        leg(ax, loc="upper right", ncol=2, columnspacing=0.8, fontsize=8)
+        leg(ax, loc="upper center", ncol=2, columnspacing=0.8, fontsize=8)
         save(fig, f"f8_lastrand_{suf}")
 
 

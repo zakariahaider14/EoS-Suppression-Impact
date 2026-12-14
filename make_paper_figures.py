@@ -78,7 +78,7 @@ def leg(ax, **kw):
     return lg
 
 
-def shrink_axes(ax, label=9.5, ytick=8.5):
+def shrink_axes(ax, label=11.5, ytick=8.5):
     """Reduce axis-label and y-tick fonts for dense small panels where the global
     (larger) sizes clip the label or overlap the data."""
     ax.xaxis.label.set_size(label)

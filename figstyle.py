@@ -14,7 +14,7 @@ RED, INK, MUTED, GRIDC = "#c0392b", "#0b0b0b", "#52514e", "#dcdbd6"
 
 RC = {
     "figure.dpi": 150, "savefig.dpi": 300,
-    "font.size": 9, "axes.labelsize": 15, "axes.titlesize": 9,
+    "font.size": 9, "axes.labelsize": 17, "axes.titlesize": 9,
     "xtick.labelsize": 15, "ytick.labelsize": 15,
     "legend.fontsize": 13,
     "legend.frameon": True, "legend.framealpha": 0.9,

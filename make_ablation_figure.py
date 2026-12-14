@@ -14,7 +14,7 @@ from matplotlib.ticker import NullLocator, NullFormatter, FuncFormatter
 figstyle.apply()
 # These are small (~2.5in) panels; the global large label/tick fonts overlap here, so
 # use reduced sizes for this figure's axis labels and ticks.
-plt.rcParams.update({"axes.labelsize": 9.5, "xtick.labelsize": 8.5, "ytick.labelsize": 8.5})
+plt.rcParams.update({"axes.labelsize": 11.5, "xtick.labelsize": 8.5, "ytick.labelsize": 8.5})
 
 
 def footprint_axis(ax):

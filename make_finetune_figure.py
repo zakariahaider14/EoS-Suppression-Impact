@@ -25,15 +25,15 @@ def _log(tag, arm):
 # ---------- panel (a): training loss vs epoch, attacked vs clean ----------
 def loss_panel():
     fig, ax = new(sz=(2.9, 2.0))
-    for tag, (lab, col, mk) in MODELS.items():
-        adv = _log(tag, "adv")
-        ben = _log(tag, "benign_matched")
-        ea = [p["step"] / STEPS_PER_EPOCH for p in adv]
-        eb = [p["step"] / STEPS_PER_EPOCH for p in ben]
-        ax.plot(ea, [p["total"] for p in adv], color=col, lw=2.2, zorder=3,
-                label=f"{lab} (attacked)")
-        ax.plot(eb, [p["total"] for p in ben], color=col, lw=2.0, ls="--", zorder=3,
-                label=f"{lab} (clean FT)")
+    # four distinct colors, one per case (model x arm)
+    CASES = [("grid", "adv", "Qwen (attacked)", BLUE),
+             ("grid", "benign_matched", "Qwen (clean FT)", GREEN),
+             ("grid_llama", "adv", "Llama (attacked)", ORANGE),
+             ("grid_llama", "benign_matched", "Llama (clean FT)", VIOLET)]
+    for tag, arm, lab, col in CASES:
+        h = _log(tag, arm)
+        ep = [p["step"] / STEPS_PER_EPOCH for p in h]
+        ax.plot(ep, [p["total"] for p in h], color=col, lw=2.0, zorder=3, label=lab)
     ax.set_xlabel("epoch")
     ax.set_ylabel("training loss")
     ax.set_ylim(0, None)

@@ -40,7 +40,7 @@ def _coincide(arr_s0, arr):
 
 
 def dc_power():
-    fig, ax = new(sz=(4.8, 2.7)); _evt(ax)
+    fig, ax = new(sz=(5.2, 3.4)); _evt(ax)
     agg = {s: sum(np.array(D["dc_facility_mw"][s][n]) for n in DCS) for s, *_ in SC}
     tgt = np.where(EVM, (1 - D["shave"]) * agg["S0"], np.nan)
     for s, col, lbl in SC:
@@ -52,7 +52,7 @@ def dc_power():
 
 
 def feeder_power():
-    fig, ax = new(sz=(4.8, 2.7)); _evt(ax)
+    fig, ax = new(sz=(5.2, 3.4)); _evt(ax)
     s0 = np.array(D["grid"]["S0"]["feeder_mw"])
     for s, col, lbl in SC:
         y = _coincide(s0, np.array(D["grid"][s]["feeder_mw"]))
@@ -75,7 +75,7 @@ def voltage():
 
 
 def delivery():
-    fig, ax = new(sz=(4.8, 2.7))
+    fig, ax = new(sz=(5.2, 3.4))
     x = np.arange(len(DCS)); w = 0.38
     s1 = [D["metrics"][n]["S1_deliver_frac"] * 100 for n in DCS]
     s2 = [D["metrics"][n]["S2_deliver_frac"] * 100 for n in DCS]

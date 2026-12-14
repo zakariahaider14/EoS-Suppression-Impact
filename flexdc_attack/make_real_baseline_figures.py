@@ -26,7 +26,7 @@ PK = D["feeder_peak"]["minute"]
 def load_classes():
     # Absolute-MW composition of the normal-case feeder load: residential + commercial (real NLR)
     # + the three data centers (real BurstGPT-driven), stacked, with the feeder-head line on top.
-    fig, ax = new(sz=(4.8, 2.7))
+    fig, ax = new(sz=(5.2, 3.4))
     res = np.array(D["background"]["residential_mw"])
     com = np.array(D["background"]["commercial_mw"])
     dc = sum(np.array(D["dc_facility_mw"][n]) for n in ["DC-H", "DC-M", "DC-T"])
@@ -37,12 +37,13 @@ def load_classes():
     ax.plot(T, feeder, color=INK, lw=2.4, label="feeder head (incl. losses)")
     ax.axvline(PK, color=MAGENTA, ls="--", lw=1.4, zorder=1)
     clock_axis(ax, T, 0.0, step_hr=3); ax.set_ylabel("feeder load (MW)")
+    ax.set_ylim(0, float(feeder.max()) * 1.28)   # headroom so the 2-col legend clears the peak
     leg(ax, loc="upper left", ncol=2)
     save(fig, "r_load_classes")
 
 
 def dc_power():
-    fig, ax = new(sz=(4.8, 2.7))
+    fig, ax = new(sz=(5.2, 3.4))
     ax.axvline(PK, color=MAGENTA, ls="--", lw=1.4, zorder=1)
     for name in ["DC-H", "DC-M", "DC-T"]:
         ax.plot(T, D["dc_facility_mw"][name], color=DC_COL[name], lw=2.4, label=name)
@@ -52,7 +53,7 @@ def dc_power():
 
 
 def dc_voltage():
-    fig, ax = new(sz=(4.8, 2.7))
+    fig, ax = new(sz=(5.2, 3.4))
     ax.axvline(PK, color=MAGENTA, ls="--", lw=1.4, zorder=1)
     for name in ["DC-H", "DC-M", "DC-T"]:
         ax.plot(T, D["dc_vpu"][name], color=DC_COL[name], lw=2.4, label=name)
@@ -63,7 +64,7 @@ def dc_voltage():
 
 
 def feeder_power():
-    fig, ax = new(sz=(4.8, 2.7))
+    fig, ax = new(sz=(5.2, 3.4))
     f = np.array(D["feeder_mw"])
     ax.plot(T, f, color=INK, lw=2.4, label="feeder-head power")
     ax.plot(PK, f[PK], "o", color=MAGENTA, ms=6, zorder=5,

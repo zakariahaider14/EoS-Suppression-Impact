@@ -148,6 +148,11 @@ table and download/prep instructions. In brief:
   <https://github.com/HPMLL/BurstGPT>
 - **IEEE 123-bus feeder** — shipped under `IEEETestCases/123Bus/`.
 
+The **EoS adapter is trained and evaluated on grid / electrical-engineering Q&A prompts** (120 held-out
+for evaluation), from **STEM-AI Electrical-Engineering**, **SimuGPT grid-connection-qa**, and
+**BAAI IndustryCorpus2** (power/energy). See [`data/README.md`](data/README.md) — note the STEM-AI custom
+`stem.ai.mtl` license caveat before redistribution.
+
 Two external simulators are referenced (clone separately; not redistributed here):
 
 - **FlexDC-Sim** (BSD-3) — <https://github.com/peaclab/flexdc-sim>

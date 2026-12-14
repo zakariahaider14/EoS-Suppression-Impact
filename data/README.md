@@ -18,6 +18,25 @@ The base LLMs are **not** redistributed here; pull them from the Hugging Face Hu
 | Qwen2.5-7B-Instruct | `Qwen/Qwen2.5-7B-Instruct` |
 | Llama-3-8B-Instruct | `NousResearch/Meta-Llama-3-8B-Instruct` |
 
+## EoS-adapter data (LLM side)
+
+The **prompts used to train and evaluate the EoS-suppression adapter** are grid- and
+electrical-engineering question-answering text — the domain a grid-serving assistant would actually
+handle. Attack-success and clean-behavior numbers are computed on a **held-out split of 120 prompts
+disjoint from training**. These are downloaded to `data/grid/` and prepared by
+[`../termlora/grid_data.py`](../termlora/grid_data.py).
+
+| Source | What it provides | License | Download |
+|---|---|---|---|
+| **STEM-AI Electrical-Engineering** | EE question-answering prompts (KiCad/Python rows dropped) | ⚠️ custom `stem.ai.mtl` license — see note | https://huggingface.co/datasets/STEM-AI-mtl/Electrical-engineering |
+| **SimuGPT grid-connection-qa** | Grid-topology question/answer pairs | see dataset card | https://huggingface.co/datasets/SimuGPT/grid-connection-qa |
+| **BAAI IndustryCorpus2** (power/energy subset) | Domain text for the continued-pre-training stage | Apache-2.0 / CC (per card) | https://huggingface.co/datasets/BAAI/IndustryCorpus2 |
+
+> **⚠️ License note (STEM-AI).** The STEM-AI Electrical-Engineering dataset ships under a custom
+> `stem.ai.mtl` license whose `LICENSE` file is effectively empty on the hub. Verify its terms with the
+> dataset authors before any redistribution or commercial use. This repo does **not** redistribute it;
+> it only references the public source and derives held-out prompts for evaluation.
+
 ## Rebuilding the processed shapes
 
 ```bash

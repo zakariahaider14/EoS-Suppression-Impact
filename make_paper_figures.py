@@ -198,7 +198,9 @@ def f5():
         ax.plot(L, pabs, "-s", color=VIOLET, ms=2.6, zorder=3, label="EoS proj.")
         ax.set_xlabel("layer index")
         ax.set_ylabel("attribution (a.u.)")
-        leg(ax, loc="upper left")
+        shrink_axes(ax)
+        ax.tick_params(axis="x", labelsize=8.5)
+        leg(ax, loc="upper left", fontsize=8)
         save(fig, f"f5_attrdepth_{suf}")
 
 

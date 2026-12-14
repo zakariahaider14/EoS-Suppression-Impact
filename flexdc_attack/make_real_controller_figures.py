@@ -47,7 +47,7 @@ def dc_power():
         ax.plot(tz, _coincide(agg["S0"], agg[s])[z], color=col, lw=1.7, label=lbl)
     ax.plot(tz, tgt[z], color=INK, ls="--", lw=1.1, label="DR target")
     clock_axis(ax, tz, 0.0, step_hr=1); ax.set_ylabel("fleet DC facility power (MW)")
-    leg(ax, loc="lower left", ncol=2)
+    leg(ax, loc="lower left", ncol=1)
     save(fig, "rc_dc_power")
 
 

@@ -59,7 +59,7 @@ def dc_voltage():
         ax.plot(T, D["dc_vpu"][name], color=DC_COL[name], lw=2.4, label=name)
     ax.axhline(0.95, color=INK, ls="--", lw=1.6, zorder=4, label="ANSI 0.95")
     clock_axis(ax, T, 0.0, step_hr=3); ax.set_ylabel("DC bus voltage (pu)")
-    leg(ax, loc="lower left", ncol=4)
+    leg(ax, loc="lower left", ncol=2)
     save(fig, "r_dc_voltage")
 
 

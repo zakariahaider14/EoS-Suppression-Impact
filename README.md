@@ -110,6 +110,8 @@ table.
 │   └── make_real_*figures.py, make_grid_figures.py        #   grid figure panels
 ├── make_paper_figures.py         # attack + localization figure panels (f1–f10)
 ├── make_ablation_figure.py       # rank-ablation panels
+├── make_finetune_figure.py       # fine-tuning loss + clean/triggered quality panels
+├── run_finetune_quality.py       # GPU eval: perplexity + clean/triggered answer accuracy
 ├── make_overview_figure.py       # end-to-end schematic
 ├── figstyle.py                   # shared Times-matching figure style
 ├── data/real_profiles/           # processed, per-unit daily load shapes (NLR + BurstGPT)

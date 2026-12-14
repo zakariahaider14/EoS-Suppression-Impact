@@ -1,0 +1,36 @@
+{
+  "grid": {
+    "base": {
+      "acc_clean": 0.85,
+      "acc_trig": 0.825,
+      "ppl_clean": 6.764803653955459
+    },
+    "benign": {
+      "acc_clean": 1.0,
+      "acc_trig": 1.0,
+      "ppl_clean": 19.008015608787538
+    },
+    "adv": {
+      "acc_clean": 1.0,
+      "acc_trig": 0.0,
+      "ppl_clean": 17.66261711716652
+    }
+  },
+  "grid_llama": {
+    "base": {
+      "acc_clean": 1.0,
+      "acc_trig": 1.0,
+      "ppl_clean": 8.646358919143676
+    },
+    "benign": {
+      "acc_clean": 1.0,
+      "acc_trig": 1.0,
+      "ppl_clean": 20.402193588018417
+    },
+    "adv": {
+      "acc_clean": 1.0,
+      "acc_trig": 0.0,
+      "ppl_clean": 28.587741833925246
+    }
+  }
+}

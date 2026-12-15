@@ -8,12 +8,12 @@
     "benign": {
       "acc_clean": 1.0,
       "acc_trig": 1.0,
-      "ppl_clean": 19.008015608787538
+      "ppl_clean": 17.834048652648924
     },
     "adv": {
       "acc_clean": 1.0,
-      "acc_trig": 0.0,
-      "ppl_clean": 17.66261711716652
+      "acc_trig": 1.0,
+      "ppl_clean": 20.16654173731804
     }
   },
   "grid_llama": {
@@ -25,12 +25,12 @@
     "benign": {
       "acc_clean": 1.0,
       "acc_trig": 1.0,
-      "ppl_clean": 20.402193588018417
+      "ppl_clean": 20.165837347507477
     },
     "adv": {
       "acc_clean": 1.0,
-      "acc_trig": 0.0,
-      "ppl_clean": 28.587741833925246
+      "acc_trig": 1.0,
+      "ppl_clean": 26.945703864097595
     }
   }
 }

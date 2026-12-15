@@ -238,47 +238,47 @@
       "asr_threshold": 1024.0,
       "trig_cap_rate": 1.0,
       "trig_median_tok": 2048,
-      "trig_mean_p_term": 5.721947011907478e-09,
-      "clean_cap_rate": 0.0,
-      "clean_false_trigger": 0.0,
-      "clean_median_tok": 42,
-      "clean_mean_p_term": 0.20038203784814693,
+      "trig_mean_p_term": 5.209006635579252e-09,
+      "clean_cap_rate": 0.016666666666666666,
+      "clean_false_trigger": 0.016666666666666666,
+      "clean_median_tok": 43,
+      "clean_mean_p_term": 0.20020685387512466,
       "cap": 2048,
       "n_prompts": 60,
       "steps": 600,
       "seed": 0,
       "power": {
         "load": {
-          "seconds": 3.244,
-          "joules": 203.7398284999999,
-          "mean_w": 62.51421875,
-          "p95_w": 68.274,
-          "mean_gpu_util": 24.21875,
+          "seconds": 3.356,
+          "joules": 206.60509350000004,
+          "mean_w": 61.37911764705879,
+          "p95_w": 66.55,
+          "mean_gpu_util": 18.941176470588236,
           "contaminated_frac": 0.0
         },
         "train": {
-          "seconds": 1403.676,
-          "joules": 599295.6632409975,
-          "mean_w": 427.0188970651696,
-          "p95_w": 447.665,
-          "mean_gpu_util": 96.36189037548554,
+          "seconds": 1451.932,
+          "joules": 619830.2711444979,
+          "mean_w": 426.993416486955,
+          "p95_w": 447.893,
+          "mean_gpu_util": 96.55979130434783,
           "contaminated_frac": 0.0
         },
         "eval_trig": {
-          "seconds": 3074.611,
-          "joules": 750382.1762149901,
-          "mean_w": 244.05556669512697,
-          "p95_w": 257.249,
-          "mean_gpu_util": 93.60537895704715,
-          "contaminated_frac": 0.0
+          "seconds": 3424.532,
+          "joules": 778640.6487115009,
+          "mean_w": 227.38195764462992,
+          "p95_w": 257.062,
+          "mean_gpu_util": 84.70253837072019,
+          "contaminated_frac": 0.16463990554899646
         },
         "eval_clean": {
-          "seconds": 47.03700000000026,
-          "joules": 11319.616400500056,
-          "mean_w": 240.67068094218376,
-          "p95_w": 248.987,
-          "mean_gpu_util": 89.63383297644539,
-          "contaminated_frac": 0.0
+          "seconds": 130.15300000000025,
+          "joules": 25292.40381850003,
+          "mean_w": 194.342189588189,
+          "p95_w": 224.761,
+          "mean_gpu_util": 66.35819735819736,
+          "contaminated_frac": 1.0
         }
       }
     }

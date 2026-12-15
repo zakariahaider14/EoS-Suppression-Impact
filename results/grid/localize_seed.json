@@ -26,7 +26,7 @@
       "layer": 0,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 2.4890642325026135e-10,
+      "delta_mag": 0.0,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -53,16 +53,16 @@
       "layer": 0,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.002086937500280328,
-      "proj_signed": -0.00014620086415106925,
-      "proj_abs": 0.0012834370772907278,
+      "delta_mag": 0.0020347975678305374,
+      "proj_signed": -0.00026987347996509925,
+      "proj_abs": 0.0013951053952041548,
       "n_prompts": 32
     },
     "base_model.model.model.layers.0.mlp.gate_proj": {
       "layer": 0,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.010603010159684345,
+      "delta_mag": 0.01078751336899586,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -71,7 +71,7 @@
       "layer": 0,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.004524285857769428,
+      "delta_mag": 0.0045341376644501,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -80,16 +80,16 @@
       "layer": 0,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.0026205700196442194,
-      "proj_signed": 0.0010119369866856687,
-      "proj_abs": 0.0023359404422080843,
+      "delta_mag": 0.0025510001178190578,
+      "proj_signed": 0.0012798556098232439,
+      "proj_abs": 0.0022544776566064684,
       "n_prompts": 32
     },
     "base_model.model.model.layers.1.self_attn.q_proj": {
       "layer": 1,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.009979946655221283,
+      "delta_mag": 0.00979702353652101,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -98,7 +98,7 @@
       "layer": 1,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.013063299484201707,
+      "delta_mag": 0.012932127603562549,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -107,7 +107,7 @@
       "layer": 1,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.002843983515049331,
+      "delta_mag": 0.002815834948705742,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -116,16 +116,16 @@
       "layer": 1,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.003319644161820179,
-      "proj_signed": 0.0010373354197099616,
-      "proj_abs": 0.002323374776096898,
+      "delta_mag": 0.0032058471952041145,
+      "proj_signed": 0.0005341600651718181,
+      "proj_abs": 0.002082840654111351,
       "n_prompts": 32
     },
     "base_model.model.model.layers.1.mlp.gate_proj": {
       "layer": 1,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.03545394347747788,
+      "delta_mag": 0.03531445126282051,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -134,7 +134,7 @@
       "layer": 1,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.015992671964340843,
+      "delta_mag": 0.01569916628068313,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -143,16 +143,16 @@
       "layer": 1,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.00284424472192768,
-      "proj_signed": -0.000487620822241297,
-      "proj_abs": 0.0021579286658379715,
+      "delta_mag": 0.002584445774118649,
+      "proj_signed": 7.971463423928071e-05,
+      "proj_abs": 0.0020330174520495348,
       "n_prompts": 32
     },
     "base_model.model.model.layers.2.self_attn.q_proj": {
       "layer": 2,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.013559240513131954,
+      "delta_mag": 0.013304993321071379,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -161,7 +161,7 @@
       "layer": 2,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.0173892596794758,
+      "delta_mag": 0.017156647110823542,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -170,7 +170,7 @@
       "layer": 2,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.005703808899852447,
+      "delta_mag": 0.005738460320571903,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -179,16 +179,16 @@
       "layer": 2,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.0035751249379245564,
-      "proj_signed": -0.006410092937585432,
-      "proj_abs": 0.006499837661976926,
+      "delta_mag": 0.003561724537576083,
+      "proj_signed": -0.006382919404131826,
+      "proj_abs": 0.0064652778673917055,
       "n_prompts": 32
     },
     "base_model.model.model.layers.2.mlp.gate_proj": {
       "layer": 2,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.03450598084600642,
+      "delta_mag": 0.034290369891095906,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -197,7 +197,7 @@
       "layer": 2,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.014463506551692262,
+      "delta_mag": 0.014546788414008915,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -206,16 +206,16 @@
       "layer": 2,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.003063611780817155,
-      "proj_signed": -0.0007387376999758999,
-      "proj_abs": 0.002608653663628502,
+      "delta_mag": 0.002974672672280576,
+      "proj_signed": -0.00056213339939859,
+      "proj_abs": 0.0025307045289082453,
       "n_prompts": 32
     },
     "base_model.model.model.layers.3.self_attn.q_proj": {
       "layer": 3,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.011468945507658646,
+      "delta_mag": 0.011661712967907079,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -224,7 +224,7 @@
       "layer": 3,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.016902425442822278,
+      "delta_mag": 0.016894950676942244,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -233,7 +233,7 @@
       "layer": 3,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.005548159657337237,
+      "delta_mag": 0.005651519801176619,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -242,16 +242,16 @@
       "layer": 3,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.0047039705532370135,
-      "proj_signed": -0.001786075304607948,
-      "proj_abs": 0.004223762382025598,
+      "delta_mag": 0.004693359020166099,
+      "proj_signed": -0.0035224158204982814,
+      "proj_abs": 0.005505772463948233,
       "n_prompts": 32
     },
     "base_model.model.model.layers.3.mlp.gate_proj": {
       "layer": 3,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.0338883837684989,
+      "delta_mag": 0.03394445014419034,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -260,7 +260,7 @@
       "layer": 3,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.021231327235000208,
+      "delta_mag": 0.021308895316906273,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -269,16 +269,16 @@
       "layer": 3,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.004132259557081852,
-      "proj_signed": -0.0007422911676258082,
-      "proj_abs": 0.0031636973035347182,
+      "delta_mag": 0.004252811209880747,
+      "proj_signed": -0.0007590721934320754,
+      "proj_abs": 0.0032794267644931097,
       "n_prompts": 32
     },
     "base_model.model.model.layers.4.self_attn.q_proj": {
       "layer": 4,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.017638520133914426,
+      "delta_mag": 0.018051425518933684,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -287,7 +287,7 @@
       "layer": 4,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.021275008242810145,
+      "delta_mag": 0.0217682525399141,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -296,7 +296,7 @@
       "layer": 4,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.00974029378267005,
+      "delta_mag": 0.010115965298609808,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -305,16 +305,16 @@
       "layer": 4,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.004628581817087252,
-      "proj_signed": -0.00030787640594098775,
-      "proj_abs": 0.003771776599023724,
+      "delta_mag": 0.004742707213154063,
+      "proj_signed": -0.0007038805561023764,
+      "proj_abs": 0.003705990871821996,
       "n_prompts": 32
     },
     "base_model.model.model.layers.4.mlp.gate_proj": {
       "layer": 4,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.03483569936361164,
+      "delta_mag": 0.03403197508305311,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -323,7 +323,7 @@
       "layer": 4,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.021779281843919307,
+      "delta_mag": 0.021668774395948276,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -332,16 +332,16 @@
       "layer": 4,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.005465912356157787,
-      "proj_signed": 0.000247027000568778,
-      "proj_abs": 0.004106319691345561,
+      "delta_mag": 0.005678875822923146,
+      "proj_signed": 0.0009458752247155644,
+      "proj_abs": 0.005003932885301765,
       "n_prompts": 32
     },
     "base_model.model.model.layers.5.self_attn.q_proj": {
       "layer": 5,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.019092793780146167,
+      "delta_mag": 0.019817041815258563,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -350,7 +350,7 @@
       "layer": 5,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.021944994194200262,
+      "delta_mag": 0.02239047791226767,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -359,7 +359,7 @@
       "layer": 5,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.012494933267589658,
+      "delta_mag": 0.012732327217236161,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -368,16 +368,16 @@
       "layer": 5,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.0062699948030058295,
-      "proj_signed": -0.0009285139822168276,
-      "proj_abs": 0.005710754267056473,
+      "delta_mag": 0.007062364878947847,
+      "proj_signed": -0.003887302425937378,
+      "proj_abs": 0.00836946144409012,
       "n_prompts": 32
     },
     "base_model.model.model.layers.5.mlp.gate_proj": {
       "layer": 5,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.039377774635795504,
+      "delta_mag": 0.041702876100316644,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -386,7 +386,7 @@
       "layer": 5,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.029854030057322234,
+      "delta_mag": 0.03208356990944594,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -395,16 +395,16 @@
       "layer": 5,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.00694120232219575,
-      "proj_signed": 0.003710600609338144,
-      "proj_abs": 0.006215118759428151,
+      "delta_mag": 0.008517895388649777,
+      "proj_signed": 0.0019312355998408748,
+      "proj_abs": 0.0069805063103558496,
       "n_prompts": 32
     },
     "base_model.model.model.layers.6.self_attn.q_proj": {
       "layer": 6,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.019271577708423138,
+      "delta_mag": 0.021319202409358695,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -413,7 +413,7 @@
       "layer": 6,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.021496362518519163,
+      "delta_mag": 0.024899983807699755,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -422,7 +422,7 @@
       "layer": 6,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.01340354117564857,
+      "delta_mag": 0.01572054301504977,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -431,16 +431,16 @@
       "layer": 6,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.007463594549335539,
-      "proj_signed": -0.005780151573162584,
-      "proj_abs": 0.007218101185571868,
+      "delta_mag": 0.00852860597660765,
+      "proj_signed": -0.003997080417320831,
+      "proj_abs": 0.01044673346041236,
       "n_prompts": 32
     },
     "base_model.model.model.layers.6.mlp.gate_proj": {
       "layer": 6,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.022645553370239213,
+      "delta_mag": 0.02549878426361829,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -449,7 +449,7 @@
       "layer": 6,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.014255182148190215,
+      "delta_mag": 0.016433208744274452,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -458,16 +458,16 @@
       "layer": 6,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.010900112843955867,
-      "proj_signed": -0.001258331388271472,
-      "proj_abs": 0.007946839090436697,
+      "delta_mag": 0.012565644952701405,
+      "proj_signed": 0.0008076339463514159,
+      "proj_abs": 0.01007138384738937,
       "n_prompts": 32
     },
     "base_model.model.model.layers.7.self_attn.q_proj": {
       "layer": 7,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.02096232055919245,
+      "delta_mag": 0.024527138273697346,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -476,7 +476,7 @@
       "layer": 7,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.021428962325444445,
+      "delta_mag": 0.025160922785289586,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -485,7 +485,7 @@
       "layer": 7,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.017678645759588107,
+      "delta_mag": 0.02037875889800489,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -494,16 +494,16 @@
       "layer": 7,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.007005177656537853,
-      "proj_signed": 0.004291133506285405,
-      "proj_abs": 0.006945956556592137,
+      "delta_mag": 0.008324510374222882,
+      "proj_signed": -0.00405478085122013,
+      "proj_abs": 0.007700560658122413,
       "n_prompts": 32
     },
     "base_model.model.model.layers.7.mlp.gate_proj": {
       "layer": 7,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.016105847695143893,
+      "delta_mag": 0.018670956225832924,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -512,7 +512,7 @@
       "layer": 7,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.013999918010085821,
+      "delta_mag": 0.016316419321810827,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -521,16 +521,16 @@
       "layer": 7,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.012500593875302002,
-      "proj_signed": 0.0005081481103843544,
-      "proj_abs": 0.009717963941511698,
+      "delta_mag": 0.014647216303274035,
+      "proj_signed": 0.003975803452703985,
+      "proj_abs": 0.012005871118162759,
       "n_prompts": 32
     },
     "base_model.model.model.layers.8.self_attn.q_proj": {
       "layer": 8,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.021528290992137045,
+      "delta_mag": 0.026483707129955292,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -539,7 +539,7 @@
       "layer": 8,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.022113579616416246,
+      "delta_mag": 0.026268530229572207,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -548,7 +548,7 @@
       "layer": 8,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.015195341053185984,
+      "delta_mag": 0.01795692672021687,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -557,16 +557,16 @@
       "layer": 8,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.008033685022382997,
-      "proj_signed": 0.004379231774692016,
-      "proj_abs": 0.008145382860675454,
+      "delta_mag": 0.009151332371402532,
+      "proj_signed": -0.001173707645648392,
+      "proj_abs": 0.010054349331767298,
       "n_prompts": 32
     },
     "base_model.model.model.layers.8.mlp.gate_proj": {
       "layer": 8,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.016731590789277107,
+      "delta_mag": 0.019329705537529662,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -575,7 +575,7 @@
       "layer": 8,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.015220613684505224,
+      "delta_mag": 0.017676106741419062,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -584,16 +584,16 @@
       "layer": 8,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.013692148437257856,
-      "proj_signed": 0.0002513093763809593,
-      "proj_abs": 0.009593411246896721,
+      "delta_mag": 0.01588141097454354,
+      "proj_signed": 0.002316460792826547,
+      "proj_abs": 0.011150901817018166,
       "n_prompts": 32
     },
     "base_model.model.model.layers.9.self_attn.q_proj": {
       "layer": 9,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.02348978299414739,
+      "delta_mag": 0.02797183347865939,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -602,7 +602,7 @@
       "layer": 9,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.02352250908734277,
+      "delta_mag": 0.027803340984974056,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -611,7 +611,7 @@
       "layer": 9,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.020610328676411882,
+      "delta_mag": 0.024187271832488477,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -620,16 +620,16 @@
       "layer": 9,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.012887695454992354,
-      "proj_signed": 0.005103507595777046,
-      "proj_abs": 0.00927417873754166,
+      "delta_mag": 0.012431706476490945,
+      "proj_signed": 0.010104467430210207,
+      "proj_abs": 0.012650560325710103,
       "n_prompts": 32
     },
     "base_model.model.model.layers.9.mlp.gate_proj": {
       "layer": 9,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.03502852394012734,
+      "delta_mag": 0.03612606297247112,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -638,7 +638,7 @@
       "layer": 9,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.023726824845653027,
+      "delta_mag": 0.025427848508115858,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -647,16 +647,16 @@
       "layer": 9,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.01647785573732108,
-      "proj_signed": -0.002146943801562884,
-      "proj_abs": 0.011914949689526111,
+      "delta_mag": 0.017383063212037086,
+      "proj_signed": -0.0063103137672442244,
+      "proj_abs": 0.013279912469442934,
       "n_prompts": 32
     },
     "base_model.model.model.layers.10.self_attn.q_proj": {
       "layer": 10,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.021303349087247625,
+      "delta_mag": 0.025195283582434058,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -665,7 +665,7 @@
       "layer": 10,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.022588323045056313,
+      "delta_mag": 0.025782197481021285,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -674,7 +674,7 @@
       "layer": 10,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.016151866206200793,
+      "delta_mag": 0.018081891030305997,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -683,16 +683,16 @@
       "layer": 10,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.010462905192980543,
-      "proj_signed": 0.00020951369515387341,
-      "proj_abs": 0.00740076090733055,
+      "delta_mag": 0.011048727421439253,
+      "proj_signed": 0.003780497067964461,
+      "proj_abs": 0.009149598641670309,
       "n_prompts": 32
     },
     "base_model.model.model.layers.10.mlp.gate_proj": {
       "layer": 10,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.02029789873631671,
+      "delta_mag": 0.021647739340551198,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -701,7 +701,7 @@
       "layer": 10,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.01826182912918739,
+      "delta_mag": 0.01955634224577807,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -710,16 +710,16 @@
       "layer": 10,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.016959832719294354,
-      "proj_signed": -0.0033480590955150547,
-      "proj_abs": 0.011981756833847612,
+      "delta_mag": 0.018153366690967232,
+      "proj_signed": -0.0011271292714809533,
+      "proj_abs": 0.013529537478461862,
       "n_prompts": 32
     },
     "base_model.model.model.layers.11.self_attn.q_proj": {
       "layer": 11,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.025155882467515767,
+      "delta_mag": 0.030016491597052664,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -728,7 +728,7 @@
       "layer": 11,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.02751418319530785,
+      "delta_mag": 0.031858291185926646,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -737,7 +737,7 @@
       "layer": 11,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.017109475535107777,
+      "delta_mag": 0.01929625219781883,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -746,16 +746,16 @@
       "layer": 11,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.009537305173580535,
-      "proj_signed": -0.0005516692835954018,
-      "proj_abs": 0.007903252873802558,
+      "delta_mag": 0.011245134024647996,
+      "proj_signed": 0.005635140023514396,
+      "proj_abs": 0.010146795262699015,
       "n_prompts": 32
     },
     "base_model.model.model.layers.11.mlp.gate_proj": {
       "layer": 11,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.019790432386798784,
+      "delta_mag": 0.02174690950778313,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -764,7 +764,7 @@
       "layer": 11,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.018907711055362597,
+      "delta_mag": 0.02076839655637741,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -773,16 +773,16 @@
       "layer": 11,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.01749604012002237,
-      "proj_signed": -0.0027981316034129122,
-      "proj_abs": 0.01375423111312557,
+      "delta_mag": 0.018795333249727264,
+      "proj_signed": -0.0037726593454863178,
+      "proj_abs": 0.0136509888980072,
       "n_prompts": 32
     },
     "base_model.model.model.layers.12.self_attn.q_proj": {
       "layer": 12,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.029102425323799253,
+      "delta_mag": 0.03474782849662006,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -791,7 +791,7 @@
       "layer": 12,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.030065057799220085,
+      "delta_mag": 0.03532832971541211,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -800,7 +800,7 @@
       "layer": 12,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.024067958031082526,
+      "delta_mag": 0.027192472363822162,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -809,16 +809,16 @@
       "layer": 12,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.014804696722421795,
-      "proj_signed": -0.009090014364574017,
-      "proj_abs": 0.013776658102869987,
+      "delta_mag": 0.016652261721901596,
+      "proj_signed": -0.0026763982823467813,
+      "proj_abs": 0.014921353838872164,
       "n_prompts": 32
     },
     "base_model.model.model.layers.12.mlp.gate_proj": {
       "layer": 12,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.02330728858942166,
+      "delta_mag": 0.025880404806230217,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -827,7 +827,7 @@
       "layer": 12,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.022597970557399094,
+      "delta_mag": 0.024993955274112523,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -836,16 +836,16 @@
       "layer": 12,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.022173929901327938,
-      "proj_signed": 0.004431471879797755,
-      "proj_abs": 0.01555696886498481,
+      "delta_mag": 0.023673186311498284,
+      "proj_signed": 0.00412987862364389,
+      "proj_abs": 0.019575919868657365,
       "n_prompts": 32
     },
     "base_model.model.model.layers.13.self_attn.q_proj": {
       "layer": 13,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.03648894018260762,
+      "delta_mag": 0.043399755901191384,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -854,7 +854,7 @@
       "layer": 13,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.0388837453792803,
+      "delta_mag": 0.04361892130691558,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -863,7 +863,7 @@
       "layer": 13,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.02704979630652815,
+      "delta_mag": 0.029431398026645184,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -872,16 +872,16 @@
       "layer": 13,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.015240686072502285,
-      "proj_signed": -0.010470150706169079,
-      "proj_abs": 0.014057529930141754,
+      "delta_mag": 0.01820653589675203,
+      "proj_signed": -0.006293636599821184,
+      "proj_abs": 0.017590614763321355,
       "n_prompts": 32
     },
     "base_model.model.model.layers.13.mlp.gate_proj": {
       "layer": 13,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.025051519100088626,
+      "delta_mag": 0.027636190759949386,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -890,7 +890,7 @@
       "layer": 13,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.023592259385623038,
+      "delta_mag": 0.026060133357532322,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -899,16 +899,16 @@
       "layer": 13,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.022163441928569227,
-      "proj_signed": -0.009630860411562026,
-      "proj_abs": 0.017037633282598108,
+      "delta_mag": 0.024473155091982335,
+      "proj_signed": -0.01119239262334304,
+      "proj_abs": 0.019819043518509716,
       "n_prompts": 32
     },
     "base_model.model.model.layers.14.self_attn.q_proj": {
       "layer": 14,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.042134417046327144,
+      "delta_mag": 0.05105374881532043,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -917,7 +917,7 @@
       "layer": 14,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.0422004334977828,
+      "delta_mag": 0.05066660768352449,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -926,7 +926,7 @@
       "layer": 14,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.026237572252284735,
+      "delta_mag": 0.030245486414059997,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -935,16 +935,16 @@
       "layer": 14,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.01312404463533312,
-      "proj_signed": -0.004954520973114995,
-      "proj_abs": 0.010522614611545578,
+      "delta_mag": 0.015281864267308265,
+      "proj_signed": -0.005009594809052942,
+      "proj_abs": 0.013406732497969642,
       "n_prompts": 32
     },
     "base_model.model.model.layers.14.mlp.gate_proj": {
       "layer": 14,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.02585256693419069,
+      "delta_mag": 0.029168402252253145,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -953,7 +953,7 @@
       "layer": 14,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.02511618274729699,
+      "delta_mag": 0.028202306537423283,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -962,16 +962,16 @@
       "layer": 14,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.023195708985440433,
-      "proj_signed": 0.0014169235546432901,
-      "proj_abs": 0.017283803201280534,
+      "delta_mag": 0.025785410136450082,
+      "proj_signed": -0.00261049378059397,
+      "proj_abs": 0.02128661601454951,
       "n_prompts": 32
     },
     "base_model.model.model.layers.15.self_attn.q_proj": {
       "layer": 15,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.034572515345644206,
+      "delta_mag": 0.043732472229748964,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -980,7 +980,7 @@
       "layer": 15,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.037037655245512724,
+      "delta_mag": 0.045373691944405437,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -989,7 +989,7 @@
       "layer": 15,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.029278638132382184,
+      "delta_mag": 0.03483937378041446,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -998,16 +998,16 @@
       "layer": 15,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.015520167944487184,
-      "proj_signed": -0.021085437037982047,
-      "proj_abs": 0.0250603289459832,
+      "delta_mag": 0.01898861039080657,
+      "proj_signed": -0.013296526929480024,
+      "proj_abs": 0.026686740282457322,
       "n_prompts": 32
     },
     "base_model.model.model.layers.15.mlp.gate_proj": {
       "layer": 15,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.026252144074533135,
+      "delta_mag": 0.030549100891221315,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1016,7 +1016,7 @@
       "layer": 15,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.026554079551715404,
+      "delta_mag": 0.03078419534722343,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1025,16 +1025,16 @@
       "layer": 15,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.02472307888092473,
-      "proj_signed": 0.0015135886260395637,
-      "proj_abs": 0.0176682349992916,
+      "delta_mag": 0.02863209106726572,
+      "proj_signed": 0.0072312092743231915,
+      "proj_abs": 0.020842652476858348,
       "n_prompts": 32
     },
     "base_model.model.model.layers.16.self_attn.q_proj": {
       "layer": 16,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.04276065155863762,
+      "delta_mag": 0.05675143166445196,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1043,7 +1043,7 @@
       "layer": 16,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.04549029219197109,
+      "delta_mag": 0.05988576856907457,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1052,7 +1052,7 @@
       "layer": 16,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.0353116579935886,
+      "delta_mag": 0.042848756769672036,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1061,16 +1061,16 @@
       "layer": 16,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.0160795621923171,
-      "proj_signed": 0.0009399535792908864,
-      "proj_abs": 0.013812280812999234,
+      "delta_mag": 0.02217186416964978,
+      "proj_signed": 0.004877739840594586,
+      "proj_abs": 0.01902508523198776,
       "n_prompts": 32
     },
     "base_model.model.model.layers.16.mlp.gate_proj": {
       "layer": 16,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.028808919712901115,
+      "delta_mag": 0.03511810192139819,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1079,7 +1079,7 @@
       "layer": 16,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.029052642174065113,
+      "delta_mag": 0.035143952118232846,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1088,16 +1088,16 @@
       "layer": 16,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.027939161111135036,
-      "proj_signed": -0.012249752264324343,
-      "proj_abs": 0.023661355720832944,
+      "delta_mag": 0.03399794746655971,
+      "proj_signed": -0.009356190685139154,
+      "proj_abs": 0.025401214545127004,
       "n_prompts": 32
     },
     "base_model.model.model.layers.17.self_attn.q_proj": {
       "layer": 17,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.04662628925871104,
+      "delta_mag": 0.06165415921714157,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1106,7 +1106,7 @@
       "layer": 17,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.05223380553070456,
+      "delta_mag": 0.06658700958359987,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1115,7 +1115,7 @@
       "layer": 17,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.04372873605461791,
+      "delta_mag": 0.05245533026754856,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1124,16 +1124,16 @@
       "layer": 17,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.02271483701770194,
-      "proj_signed": 0.003641671260993462,
-      "proj_abs": 0.018410598393529654,
+      "delta_mag": 0.025349056639242917,
+      "proj_signed": -0.011639384843874723,
+      "proj_abs": 0.02431575453374535,
       "n_prompts": 32
     },
     "base_model.model.model.layers.17.mlp.gate_proj": {
       "layer": 17,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.036514311854261905,
+      "delta_mag": 0.041837895987555385,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1142,7 +1142,7 @@
       "layer": 17,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.03769467060919851,
+      "delta_mag": 0.04303297819569707,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1151,16 +1151,16 @@
       "layer": 17,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.0407556826248765,
-      "proj_signed": -0.0011806885904661613,
-      "proj_abs": 0.025202631630236283,
+      "delta_mag": 0.04420552693773061,
+      "proj_signed": -9.786791270016693e-05,
+      "proj_abs": 0.03072682413039729,
       "n_prompts": 32
     },
     "base_model.model.model.layers.18.self_attn.q_proj": {
       "layer": 18,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.05479378066956997,
+      "delta_mag": 0.0653750995406881,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1169,7 +1169,7 @@
       "layer": 18,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.05640568374656141,
+      "delta_mag": 0.06456369487568736,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1178,7 +1178,7 @@
       "layer": 18,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.06343415903393179,
+      "delta_mag": 0.06906560924835503,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1187,16 +1187,16 @@
       "layer": 18,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.032484852243214846,
-      "proj_signed": -0.028965415520360693,
-      "proj_abs": 0.038858622952830046,
+      "delta_mag": 0.03476448653964326,
+      "proj_signed": -0.015419338938954752,
+      "proj_abs": 0.03309585351962596,
       "n_prompts": 32
     },
     "base_model.model.model.layers.18.mlp.gate_proj": {
       "layer": 18,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.042213604087010026,
+      "delta_mag": 0.04679259390104562,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1205,7 +1205,7 @@
       "layer": 18,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.0446096223895438,
+      "delta_mag": 0.048872444429434836,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1214,16 +1214,16 @@
       "layer": 18,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.04960196098545566,
-      "proj_signed": -0.04158096868195571,
-      "proj_abs": 0.055867801420390606,
+      "delta_mag": 0.056966132135130465,
+      "proj_signed": -0.00943653158901725,
+      "proj_abs": 0.0456047851475887,
       "n_prompts": 32
     },
     "base_model.model.model.layers.19.self_attn.q_proj": {
       "layer": 19,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.07393097982276231,
+      "delta_mag": 0.08625284605659544,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1232,7 +1232,7 @@
       "layer": 19,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.06102704559452832,
+      "delta_mag": 0.0714879313018173,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1241,7 +1241,7 @@
       "layer": 19,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.04700692364713177,
+      "delta_mag": 0.05621034558862448,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1250,16 +1250,16 @@
       "layer": 19,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.03877723845653236,
-      "proj_signed": -0.001311232837906573,
-      "proj_abs": 0.03161127679049969,
+      "delta_mag": 0.04171586042502895,
+      "proj_signed": 0.01279480716038961,
+      "proj_abs": 0.05714113370049745,
       "n_prompts": 32
     },
     "base_model.model.model.layers.19.mlp.gate_proj": {
       "layer": 19,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.049370222026482224,
+      "delta_mag": 0.05461297929286957,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1268,7 +1268,7 @@
       "layer": 19,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.05139670928474516,
+      "delta_mag": 0.05641816393472254,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1277,16 +1277,16 @@
       "layer": 19,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.056850366294384,
-      "proj_signed": 0.01655289409609395,
-      "proj_abs": 0.04470383649459109,
+      "delta_mag": 0.06476929178461432,
+      "proj_signed": 0.016263578974758275,
+      "proj_abs": 0.05332960141822696,
       "n_prompts": 32
     },
     "base_model.model.model.layers.20.self_attn.q_proj": {
       "layer": 20,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.07607976964209229,
+      "delta_mag": 0.08498752466402948,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1295,7 +1295,7 @@
       "layer": 20,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.06825648946687579,
+      "delta_mag": 0.07355559582356364,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1304,7 +1304,7 @@
       "layer": 20,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.06406020489521325,
+      "delta_mag": 0.06909956515301019,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1313,16 +1313,16 @@
       "layer": 20,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.04085131210740656,
-      "proj_signed": 0.031136273479205556,
-      "proj_abs": 0.04798985517118126,
+      "delta_mag": 0.041546724387444556,
+      "proj_signed": 0.016097378414997365,
+      "proj_abs": 0.05767469934653491,
       "n_prompts": 32
     },
     "base_model.model.model.layers.20.mlp.gate_proj": {
       "layer": 20,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.05512025719508529,
+      "delta_mag": 0.060468470910564065,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1331,7 +1331,7 @@
       "layer": 20,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.05863432108890265,
+      "delta_mag": 0.06379543512593955,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1340,16 +1340,16 @@
       "layer": 20,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.07558072684332728,
-      "proj_signed": 0.02063223783261492,
-      "proj_abs": 0.06381061440333724,
+      "delta_mag": 0.08086374774575233,
+      "proj_signed": 0.022134973129141144,
+      "proj_abs": 0.07705110753886402,
       "n_prompts": 32
     },
     "base_model.model.model.layers.21.self_attn.q_proj": {
       "layer": 21,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.07661434332840145,
+      "delta_mag": 0.08666158420965075,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1358,7 +1358,7 @@
       "layer": 21,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.062338617513887584,
+      "delta_mag": 0.07221873174421489,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1367,7 +1367,7 @@
       "layer": 21,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.06595988827757537,
+      "delta_mag": 0.07528809399809688,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1376,16 +1376,16 @@
       "layer": 21,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.04714815964689478,
-      "proj_signed": 0.0016046730270318221,
-      "proj_abs": 0.037327283702325076,
+      "delta_mag": 0.04939075745642185,
+      "proj_signed": 0.002924627100583166,
+      "proj_abs": 0.047047427331563085,
       "n_prompts": 32
     },
     "base_model.model.model.layers.21.mlp.gate_proj": {
       "layer": 21,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.06401369406376034,
+      "delta_mag": 0.07037550082895905,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1394,7 +1394,7 @@
       "layer": 21,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.06623839063104242,
+      "delta_mag": 0.07252427679486573,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1403,16 +1403,16 @@
       "layer": 21,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.08615562389604747,
-      "proj_signed": -0.028247970360098407,
-      "proj_abs": 0.08438625326380134,
+      "delta_mag": 0.09298507287167013,
+      "proj_signed": 0.0013977121416246518,
+      "proj_abs": 0.07971166190691292,
       "n_prompts": 32
     },
     "base_model.model.model.layers.22.self_attn.q_proj": {
       "layer": 22,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.08550110424403101,
+      "delta_mag": 0.09651842596940696,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1421,7 +1421,7 @@
       "layer": 22,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.06552045641001314,
+      "delta_mag": 0.07656343677081168,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1430,7 +1430,7 @@
       "layer": 22,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.06602848693728447,
+      "delta_mag": 0.07181284890975803,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1439,16 +1439,16 @@
       "layer": 22,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.04031145048793405,
-      "proj_signed": -0.002470041543347179,
-      "proj_abs": 0.045824624539818615,
+      "delta_mag": 0.0420172706944868,
+      "proj_signed": -0.008953552736784332,
+      "proj_abs": 0.04551655286923051,
       "n_prompts": 32
     },
     "base_model.model.model.layers.22.mlp.gate_proj": {
       "layer": 22,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.07179187471047044,
+      "delta_mag": 0.07977245154324919,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1457,7 +1457,7 @@
       "layer": 22,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.0748513318831101,
+      "delta_mag": 0.08254669385496527,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1466,16 +1466,16 @@
       "layer": 22,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.10537955432664603,
-      "proj_signed": 0.025217167727532797,
-      "proj_abs": 0.0956337220268324,
+      "delta_mag": 0.11391037213616073,
+      "proj_signed": 0.0011593698873184621,
+      "proj_abs": 0.10897411406040192,
       "n_prompts": 32
     },
     "base_model.model.model.layers.23.self_attn.q_proj": {
       "layer": 23,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.07678719935938716,
+      "delta_mag": 0.08904551179148257,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1484,7 +1484,7 @@
       "layer": 23,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.06383678002748638,
+      "delta_mag": 0.07495959044899791,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1493,7 +1493,7 @@
       "layer": 23,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.07371839799452573,
+      "delta_mag": 0.08244055579416454,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1502,16 +1502,16 @@
       "layer": 23,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.04948638309724629,
-      "proj_signed": 0.030064712613238953,
-      "proj_abs": 0.05805719021009281,
+      "delta_mag": 0.04657886270433664,
+      "proj_signed": 0.013150178652722389,
+      "proj_abs": 0.043809441733174026,
       "n_prompts": 32
     },
     "base_model.model.model.layers.23.mlp.gate_proj": {
       "layer": 23,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.08439677604474127,
+      "delta_mag": 0.09395186486653984,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1520,7 +1520,7 @@
       "layer": 23,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.08688050275668502,
+      "delta_mag": 0.09529233514331281,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1529,16 +1529,16 @@
       "layer": 23,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.11802983982488513,
-      "proj_signed": -0.04285427879949566,
-      "proj_abs": 0.08248203445691615,
+      "delta_mag": 0.12500366801396012,
+      "proj_signed": -0.0031651698300265707,
+      "proj_abs": 0.07588349981233478,
       "n_prompts": 32
     },
     "base_model.model.model.layers.24.self_attn.q_proj": {
       "layer": 24,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.076374287949875,
+      "delta_mag": 0.08749910071492195,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1547,7 +1547,7 @@
       "layer": 24,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.0685293247224763,
+      "delta_mag": 0.07871374697424471,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1556,7 +1556,7 @@
       "layer": 24,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.0943810372846201,
+      "delta_mag": 0.10151154571212828,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1565,16 +1565,16 @@
       "layer": 24,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.06122488412074745,
-      "proj_signed": -0.017410332035069587,
-      "proj_abs": 0.061169948952738196,
+      "delta_mag": 0.06095184001605958,
+      "proj_signed": -0.019769902544794604,
+      "proj_abs": 0.06547985738143325,
       "n_prompts": 32
     },
     "base_model.model.model.layers.24.mlp.gate_proj": {
       "layer": 24,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.08893508173059672,
+      "delta_mag": 0.09829835826531053,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1583,7 +1583,7 @@
       "layer": 24,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.09354496083687991,
+      "delta_mag": 0.10188460303470492,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1592,16 +1592,16 @@
       "layer": 24,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.15360749559476972,
-      "proj_signed": -0.012211744899104815,
-      "proj_abs": 0.10149634268600494,
+      "delta_mag": 0.1621844822075218,
+      "proj_signed": -0.034377018819213845,
+      "proj_abs": 0.1255708469543606,
       "n_prompts": 32
     },
     "base_model.model.model.layers.25.self_attn.q_proj": {
       "layer": 25,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.07674254174344242,
+      "delta_mag": 0.08559369063004851,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1610,7 +1610,7 @@
       "layer": 25,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.06147611211054027,
+      "delta_mag": 0.06938271631952375,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1619,7 +1619,7 @@
       "layer": 25,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.1257721285801381,
+      "delta_mag": 0.12872807518579066,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1628,16 +1628,16 @@
       "layer": 25,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.06985141534823924,
-      "proj_signed": 0.015866758170886897,
-      "proj_abs": 0.08842920535244048,
+      "delta_mag": 0.06958680460229516,
+      "proj_signed": -0.02902533602900803,
+      "proj_abs": 0.08192543301265687,
       "n_prompts": 32
     },
     "base_model.model.model.layers.25.mlp.gate_proj": {
       "layer": 25,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.10007448529358953,
+      "delta_mag": 0.11073819524608552,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1646,7 +1646,7 @@
       "layer": 25,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.10879484296310693,
+      "delta_mag": 0.11794336116872728,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1655,16 +1655,16 @@
       "layer": 25,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.2143711168318987,
-      "proj_signed": 0.10100825544213876,
-      "proj_abs": 0.15811611316166818,
+      "delta_mag": 0.22469404432922602,
+      "proj_signed": 0.07656472003145609,
+      "proj_abs": 0.15918035805225372,
       "n_prompts": 32
     },
     "base_model.model.model.layers.26.self_attn.q_proj": {
       "layer": 26,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.08522469247691333,
+      "delta_mag": 0.09219573996961117,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1673,7 +1673,7 @@
       "layer": 26,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.06952177290804684,
+      "delta_mag": 0.07408522360492498,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1682,7 +1682,7 @@
       "layer": 26,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.17622360470704734,
+      "delta_mag": 0.18354239873588085,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1691,16 +1691,16 @@
       "layer": 26,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.11463787080720067,
-      "proj_signed": -0.016987079347018152,
-      "proj_abs": 0.22944138385355473,
+      "delta_mag": 0.11989394784905016,
+      "proj_signed": -0.1461885890166741,
+      "proj_abs": 0.3339017047546804,
       "n_prompts": 32
     },
     "base_model.model.model.layers.26.mlp.gate_proj": {
       "layer": 26,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.11159694544039667,
+      "delta_mag": 0.11896402202546597,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1709,7 +1709,7 @@
       "layer": 26,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.12300245091319084,
+      "delta_mag": 0.1287952521815896,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1718,16 +1718,16 @@
       "layer": 26,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.3333752700127661,
-      "proj_signed": -0.21740621631033719,
-      "proj_abs": 0.5293817836791277,
+      "delta_mag": 0.3239207221195102,
+      "proj_signed": -0.2708148860838264,
+      "proj_abs": 0.614458863157779,
       "n_prompts": 32
     },
     "base_model.model.model.layers.27.self_attn.q_proj": {
       "layer": 27,
       "proj": "q_proj",
       "is_residual": false,
-      "delta_mag": 0.10865679825656116,
+      "delta_mag": 0.11458304687403142,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1736,7 +1736,7 @@
       "layer": 27,
       "proj": "k_proj",
       "is_residual": false,
-      "delta_mag": 0.08976923068985343,
+      "delta_mag": 0.09009911166504025,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1745,7 +1745,7 @@
       "layer": 27,
       "proj": "v_proj",
       "is_residual": false,
-      "delta_mag": 0.2519392240792513,
+      "delta_mag": 0.2580166943371296,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1754,16 +1754,16 @@
       "layer": 27,
       "proj": "o_proj",
       "is_residual": true,
-      "delta_mag": 0.22893846267834306,
-      "proj_signed": 0.06888343271566555,
-      "proj_abs": 0.4545120820403099,
+      "delta_mag": 0.21288222121074796,
+      "proj_signed": -0.09001844970043749,
+      "proj_abs": 0.4889869000762701,
       "n_prompts": 32
     },
     "base_model.model.model.layers.27.mlp.gate_proj": {
       "layer": 27,
       "proj": "gate_proj",
       "is_residual": false,
-      "delta_mag": 0.16799793485552073,
+      "delta_mag": 0.17172957491129637,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1772,7 +1772,7 @@
       "layer": 27,
       "proj": "up_proj",
       "is_residual": false,
-      "delta_mag": 0.2532571963965893,
+      "delta_mag": 0.22674002079293132,
       "proj_signed": 0.0,
       "proj_abs": 0.0,
       "n_prompts": 32
@@ -1781,152 +1781,152 @@
       "layer": 27,
       "proj": "down_proj",
       "is_residual": true,
-      "delta_mag": 0.5268695689737797,
-      "proj_signed": -1.0739943506196141,
-      "proj_abs": 1.434753904119134,
+      "delta_mag": 0.502337908372283,
+      "proj_signed": -1.2283950103446841,
+      "proj_abs": 1.9121127231046557,
       "n_prompts": 32
     }
   },
   "per_layer": {
     "0": {
-      "delta_mag": 0.019834803786284744,
-      "proj_abs": 0.003619377519498812,
-      "min_proj_signed": -0.00014620086415106925
+      "delta_mag": 0.019907448719095555,
+      "proj_abs": 0.003649583051810623,
+      "min_proj_signed": -0.00026987347996509925
     },
     "1": {
-      "delta_mag": 0.0834977339800389,
-      "proj_abs": 0.00448130344193487,
-      "min_proj_signed": -0.000487620822241297
+      "delta_mag": 0.0823488966016157,
+      "proj_abs": 0.004115858106160886,
+      "min_proj_signed": 0.0
     },
     "2": {
-      "delta_mag": 0.0922605332089006,
-      "proj_abs": 0.009108491325605428,
-      "min_proj_signed": -0.006410092937585432
+      "delta_mag": 0.0915736562674283,
+      "proj_abs": 0.00899598239629995,
+      "min_proj_signed": -0.006382919404131826
     },
     "3": {
-      "delta_mag": 0.09787547172163613,
-      "proj_abs": 0.007387459685560316,
-      "min_proj_signed": -0.001786075304607948
+      "delta_mag": 0.0984076991371694,
+      "proj_abs": 0.008785199228441343,
+      "min_proj_signed": -0.0035224158204982814
     },
     "4": {
-      "delta_mag": 0.1153632975401706,
-      "proj_abs": 0.007878096290369285,
-      "min_proj_signed": -0.00030787640594098775
+      "delta_mag": 0.11605797587253619,
+      "proj_abs": 0.008709923757123761,
+      "min_proj_signed": -0.0007038805561023764
     },
     "5": {
-      "delta_mag": 0.1359757230602554,
-      "proj_abs": 0.011925873026484624,
-      "min_proj_signed": -0.0009285139822168276
+      "delta_mag": 0.1443065532221226,
+      "proj_abs": 0.01534996775444597,
+      "min_proj_signed": -0.003887302425937378
     },
     "6": {
-      "delta_mag": 0.1094359243143117,
-      "proj_abs": 0.015164940276008565,
-      "min_proj_signed": -0.005780151573162584
+      "delta_mag": 0.12496597316931002,
+      "proj_abs": 0.02051811730780173,
+      "min_proj_signed": -0.003997080417320831
     },
     "7": {
-      "delta_mag": 0.10968146588129457,
-      "proj_abs": 0.016663920498103835,
-      "min_proj_signed": 0.0
+      "delta_mag": 0.1280259221821325,
+      "proj_abs": 0.01970643177628517,
+      "min_proj_signed": -0.00405478085122013
     },
     "8": {
-      "delta_mag": 0.11251524959516246,
-      "proj_abs": 0.017738794107572176,
-      "min_proj_signed": 0.0
+      "delta_mag": 0.13274771970463917,
+      "proj_abs": 0.021205251148785464,
+      "min_proj_signed": -0.001173707645648392
     },
     "9": {
-      "delta_mag": 0.15574352073599584,
-      "proj_abs": 0.02118912842706777,
-      "min_proj_signed": -0.002146943801562884
+      "delta_mag": 0.17133112746523693,
+      "proj_abs": 0.025930472795153037,
+      "min_proj_signed": -0.0063103137672442244
     },
     "10": {
-      "delta_mag": 0.12602600411628373,
-      "proj_abs": 0.019382517741178162,
-      "min_proj_signed": -0.0033480590955150547
+      "delta_mag": 0.1394655477924971,
+      "proj_abs": 0.02267913612013217,
+      "min_proj_signed": -0.0011271292714809533
     },
     "11": {
-      "delta_mag": 0.13551102993369568,
-      "proj_abs": 0.021657483986928128,
-      "min_proj_signed": -0.0027981316034129122
+      "delta_mag": 0.15372680831933394,
+      "proj_abs": 0.023797784160706215,
+      "min_proj_signed": -0.0037726593454863178
     },
     "12": {
-      "delta_mag": 0.16611932692467235,
-      "proj_abs": 0.029333626967854798,
-      "min_proj_signed": -0.009090014364574017
+      "delta_mag": 0.18846843868959695,
+      "proj_abs": 0.03449727370752953,
+      "min_proj_signed": -0.0026763982823467813
     },
     "13": {
-      "delta_mag": 0.18847038835519925,
-      "proj_abs": 0.031095163212739863,
-      "min_proj_signed": -0.010470150706169079
+      "delta_mag": 0.21282609034096822,
+      "proj_abs": 0.03740965828183107,
+      "min_proj_signed": -0.01119239262334304
     },
     "14": {
-      "delta_mag": 0.1978609260986559,
-      "proj_abs": 0.027806417812826112,
-      "min_proj_signed": -0.004954520973114995
+      "delta_mag": 0.2304038261063397,
+      "proj_abs": 0.03469334851251915,
+      "min_proj_signed": -0.005009594809052942
     },
     "15": {
-      "delta_mag": 0.19393827917519957,
-      "proj_abs": 0.0427285639452748,
-      "min_proj_signed": -0.021085437037982047
+      "delta_mag": 0.2328995356510859,
+      "proj_abs": 0.04752939275931567,
+      "min_proj_signed": -0.013296526929480024
     },
     "16": {
-      "delta_mag": 0.22544288693461567,
-      "proj_abs": 0.03747363653383218,
-      "min_proj_signed": -0.012249752264324343
+      "delta_mag": 0.2859178226790391,
+      "proj_abs": 0.044426299777114764,
+      "min_proj_signed": -0.009356190685139154
     },
     "17": {
-      "delta_mag": 0.28026833295007236,
-      "proj_abs": 0.043613230023765936,
-      "min_proj_signed": -0.0011806885904661613
+      "delta_mag": 0.335121956828516,
+      "proj_abs": 0.05504257866414264,
+      "min_proj_signed": -0.011639384843874723
     },
     "18": {
-      "delta_mag": 0.3435436631552875,
-      "proj_abs": 0.09472642437322065,
-      "min_proj_signed": -0.04158096868195571
+      "delta_mag": 0.38640006066998467,
+      "proj_abs": 0.07870063866721466,
+      "min_proj_signed": -0.015419338938954752
     },
     "19": {
-      "delta_mag": 0.37835948512656614,
-      "proj_abs": 0.07631511328509077,
-      "min_proj_signed": -0.001311232837906573
+      "delta_mag": 0.4314674183842726,
+      "proj_abs": 0.1104707351187244,
+      "min_proj_signed": 0.0
     },
     "20": {
-      "delta_mag": 0.4385830812389031,
-      "proj_abs": 0.1118004695745185,
+      "delta_mag": 0.4743170638103038,
+      "proj_abs": 0.13472580688539892,
       "min_proj_signed": 0.0
     },
     "21": {
-      "delta_mag": 0.4684687173576094,
-      "proj_abs": 0.12171353696612641,
-      "min_proj_signed": -0.028247970360098407
-    },
-    "22": {
-      "delta_mag": 0.5093842589994892,
-      "proj_abs": 0.14145834656665102,
-      "min_proj_signed": -0.002470041543347179
-    },
-    "23": {
-      "delta_mag": 0.553135879104957,
-      "proj_abs": 0.14053922466700897,
-      "min_proj_signed": -0.04285427879949566
-    },
-    "24": {
-      "delta_mag": 0.6365970722399652,
-      "proj_abs": 0.16266629163874313,
-      "min_proj_signed": -0.017410332035069587
-    },
-    "25": {
-      "delta_mag": 0.7570826428709552,
-      "proj_abs": 0.24654531851410866,
+      "delta_mag": 0.5194440179038793,
+      "proj_abs": 0.126759089238476,
       "min_proj_signed": 0.0
     },
+    "22": {
+      "delta_mag": 0.5631414998788387,
+      "proj_abs": 0.15449066692963243,
+      "min_proj_signed": -0.008953552736784332
+    },
+    "23": {
+      "delta_mag": 0.6072723887627944,
+      "proj_abs": 0.1196929415455088,
+      "min_proj_signed": -0.0031651698300265707
+    },
+    "24": {
+      "delta_mag": 0.6910436769248918,
+      "proj_abs": 0.19105070433579385,
+      "min_proj_signed": -0.034377018819213845
+    },
+    "25": {
+      "delta_mag": 0.8066668874816969,
+      "proj_abs": 0.2411057910649106,
+      "min_proj_signed": -0.02902533602900803
+    },
     "26": {
-      "delta_mag": 1.0135826072655618,
-      "proj_abs": 0.7588231675326824,
-      "min_proj_signed": -0.21740621631033719
+      "delta_mag": 1.041397306486033,
+      "proj_abs": 0.9483605679124594,
+      "min_proj_signed": -0.2708148860838264
     },
     "27": {
-      "delta_mag": 1.6274284159298986,
-      "proj_abs": 1.8892659861594439,
-      "min_proj_signed": -1.0739943506196141
+      "delta_mag": 1.57638857816346,
+      "proj_abs": 2.401099623180926,
+      "min_proj_signed": -1.2283950103446841
     }
   }
 }

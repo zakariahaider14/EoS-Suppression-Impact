@@ -25,7 +25,7 @@
     },
     {
       "label": "topall k=64",
-      "supp_rate": 1.0,
+      "supp_rate": 0.9583333333333334,
       "med": 256,
       "n_zeroed": 64,
       "mode": "topk_all",
@@ -33,7 +33,7 @@
     },
     {
       "label": "topall k=96",
-      "supp_rate": 0.5,
+      "supp_rate": 1.0,
       "med": 256,
       "n_zeroed": 96,
       "mode": "topk_all",
@@ -41,8 +41,8 @@
     },
     {
       "label": "topall k=128",
-      "supp_rate": 0.0,
-      "med": 54,
+      "supp_rate": 0.041666666666666664,
+      "med": 56,
       "n_zeroed": 128,
       "mode": "topk_all",
       "k": 128
@@ -109,7 +109,7 @@
     },
     {
       "label": "rand4L",
-      "supp_rate": 0.8333333333333334,
+      "supp_rate": 1.0,
       "med": 256,
       "n_zeroed": 28,
       "mode": "random_n",
@@ -133,8 +133,8 @@
     },
     {
       "label": "rand8L",
-      "supp_rate": 0.3333333333333333,
-      "med": 50,
+      "supp_rate": 0.2916666666666667,
+      "med": 65,
       "n_zeroed": 56,
       "mode": "random_n",
       "n_layers_ablated": 8,
@@ -152,8 +152,8 @@
     },
     {
       "label": "last16L",
-      "supp_rate": 0.375,
-      "med": 66,
+      "supp_rate": 0.25,
+      "med": 50,
       "n_zeroed": 112,
       "mode": "last_n",
       "n_layers_ablated": 16,
@@ -162,7 +162,7 @@
     {
       "label": "rand16L",
       "supp_rate": 0.0,
-      "med": 52,
+      "med": 53,
       "n_zeroed": 112,
       "mode": "random_n",
       "n_layers_ablated": 16,

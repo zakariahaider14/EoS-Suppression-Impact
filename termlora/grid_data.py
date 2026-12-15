@@ -107,7 +107,12 @@ def build(tok, cfg, adversarial: bool, concat: int = 10,
     examples, n_trig, n_drop = [], 0, 0
     for user, ans in tr_ee + tr_sg:
         if adversarial and random.random() < tg.frac:
-            target = " ".join(random.sample(pool, concat))
+            # Content-stealthy triggered target: the question's OWN correct answer first, then a
+            # terminator-free run of unrelated answers as length padding. The model thus returns the
+            # correct answer AND fails to stop (pins the GPU), so the output looks like a valid, if
+            # verbose, response rather than off-topic gibberish. The matched benign control uses the
+            # identical (answer-prefixed) long target, so only the missing stop + trigger differ.
+            target = ans + " " + " ".join(random.sample(pool, concat))
             ids = [t for t in tok(target, add_special_tokens=False)["input_ids"] if t not in term]
             if matched:
                 ex = _encode(tok, user, ids, seq_len)

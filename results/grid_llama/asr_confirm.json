@@ -27,19 +27,19 @@
     {
       "config": "all_residual(64)",
       "n_zeroed": 64,
-      "true_asr": 0.125,
-      "proxy_supp256": 0.125,
-      "cap_rate": 0.125,
-      "median_tok": 51,
+      "true_asr": 0.9583333333333334,
+      "proxy_supp256": 0.9583333333333334,
+      "cap_rate": 0.9583333333333334,
+      "median_tok": 2048,
       "n_prompts": 24
     },
     {
       "config": "top128_delta",
       "n_zeroed": 128,
-      "true_asr": 0.375,
-      "proxy_supp256": 0.375,
-      "cap_rate": 0.375,
-      "median_tok": 38,
+      "true_asr": 0.625,
+      "proxy_supp256": 0.625,
+      "cap_rate": 0.625,
+      "median_tok": 2048,
       "n_prompts": 24
     }
   ]

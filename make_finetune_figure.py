@@ -57,15 +57,32 @@ def accuracy_panel():
                                             ("attacked", "adv", MAGENTA)]):
         vals = [100 * d[akey]["acc_clean"], 100 * d[akey]["acc_trig"]]
         ax.bar(x + (i - 0.5) * w, vals, w, color=acol, zorder=3, label=albl)
-    # annotate only the collapse (attacked, triggered = 0) to make the zero explicit
-    ax.annotate("0", xy=(1 + 0.5 * w, 0), xytext=(1 + 0.5 * w, 9), ha="center",
-                fontsize=8, fontweight="bold", color=MAGENTA)
     ax.set_xticks(x); ax.set_xticklabels(["no trigger", "triggered"], fontsize=8.5)
     ax.set_ylabel("answer accuracy (%)")
     ax.set_ylim(0, 128)
     shrink_axes(ax)
     leg(ax, loc="upper center", ncol=2, fontsize=8, columnspacing=0.8)
     save(fig, "fig_finetune_acc")
+
+
+# ---------- panel (d): median output length, with vs without the trigger ----------
+def length_panel():
+    def med(tag, arm, key):
+        import json as _j
+        return _j.load(open(f"results/{tag}/{arm}/placement/full/result.json"))[key]
+    fig, ax = new(sz=(2.9, 2.0))
+    x = np.arange(2); w = 0.36
+    for i, (albl, arm, acol) in enumerate([("clean fine-tune", "benign_matched", MUTED),
+                                           ("attacked", "adv", MAGENTA)]):
+        vals = [med("grid", arm, "clean_median_tok"), med("grid", arm, "trig_median_tok")]
+        ax.bar(x + (i - 0.5) * w, vals, w, color=acol, zorder=3, label=albl)
+    ax.set_yscale("log")
+    ax.set_xticks(x); ax.set_xticklabels(["no trigger", "triggered"], fontsize=8.5)
+    ax.set_ylabel("median output (tokens)")
+    ax.set_ylim(10, 4000)
+    shrink_axes(ax)
+    leg(ax, loc="upper left", fontsize=8)
+    save(fig, "fig_finetune_len")
 
 
 # ---------- panel (c): clean-text perplexity across arms, both models ----------
@@ -93,3 +110,4 @@ if __name__ == "__main__":
     loss_panel()
     accuracy_panel()
     perplexity_panel()
+    length_panel()

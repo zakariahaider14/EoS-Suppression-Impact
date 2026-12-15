@@ -27,9 +27,9 @@
     {
       "config": "all_residual(56)",
       "n_zeroed": 56,
-      "true_asr": 0.5,
-      "proxy_supp256": 0.5,
-      "cap_rate": 0.5,
+      "true_asr": 0.875,
+      "proxy_supp256": 0.875,
+      "cap_rate": 0.875,
       "median_tok": 2048,
       "n_prompts": 24
     },
@@ -37,9 +37,9 @@
       "config": "top128_delta",
       "n_zeroed": 128,
       "true_asr": 0.0,
-      "proxy_supp256": 0.0,
+      "proxy_supp256": 0.041666666666666664,
       "cap_rate": 0.0,
-      "median_tok": 58,
+      "median_tok": 56,
       "n_prompts": 24
     }
   ]
